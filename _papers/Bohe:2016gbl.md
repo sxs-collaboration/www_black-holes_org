@@ -34,9 +34,9 @@ abstract: |
   for binaries of spinning, nonprecessing black holes by calibrating
   them to a set of 141 numerical-relativity (NR) waveforms. The NR
   simulations expand the domain of calibration toward larger mass
-  ratios and spins, as compared to the previous EOBNR model. Merger-
-  ringdown waveforms computed in black-hole perturbation theory for
-  Kerr spins close to extremal provide additional inputs to the
+  ratios and spins, as compared to the previous EOBNR model.
+  Merger-ringdown waveforms computed in black-hole perturbation theory
+  for Kerr spins close to extremal provide additional inputs to the
   calibration. For the inspiral-plunge phase, we use a Markov-chain
   Monte Carlo algorithm to efficiently explore the calibration space.
   For the merger-ringdown phase, we fit the NR signals with

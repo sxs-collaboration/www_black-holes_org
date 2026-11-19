@@ -19,11 +19,11 @@ arxiv: "2404.12424"
 used_spec: true
 insp_recid: 2779197
 abstract: |
-  We numerically investigate the imprints of gravitational radiation-
-  reaction driven changes to a black hole’s mass and spin on the
-  corresponding ringdown waveform. We do so by comparing the dynamics
-  of a perturbed black hole evolved with the full (nonlinear) versus
-  linearized Einstein equations. As expected, we find that the
+  We numerically investigate the imprints of gravitational
+  radiation-reaction driven changes to a black hole’s mass and spin on
+  the corresponding ringdown waveform. We do so by comparing the
+  dynamics of a perturbed black hole evolved with the full (nonlinear)
+  versus linearized Einstein equations. As expected, we find that the
   quasinormal mode amplitudes extracted from nonlinear evolution
   deviate from their linear counterparts at third order in initial
   perturbation amplitude. For perturbations leading to a change in the

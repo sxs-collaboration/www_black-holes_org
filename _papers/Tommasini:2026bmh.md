@@ -16,14 +16,15 @@ abstract: |
   Reducing orbital eccentricity in numerical relativity simulations of
   binary black holes is essential for producing astrophysically
   relevant gravitational wave models, as many of these systems are
-  expected to be near circular in nature. Standard eccentricity-
-  reduction procedures rely on iterative schemes, often requiring four
-  or more trial simulations to achieve desired thresholds. This
-  approach is computationally expensive because each trial simulation
-  adds <math display="inline"><mo>∼</mo><mn>10</mn><mo>%</mo></math>
-  to the total simulation run-time of multiple weeks to months. We
-  introduce a data-driven approach that accelerates this process by
-  learning the values of the initial orbital frequency, <math
+  expected to be near circular in nature. Standard
+  eccentricity-reduction procedures rely on iterative schemes, often
+  requiring four or more trial simulations to achieve desired
+  thresholds. This approach is computationally expensive because each
+  trial simulation adds <math
+  display="inline"><mo>∼</mo><mn>10</mn><mo>%</mo></math> to the total
+  simulation run-time of multiple weeks to months. We introduce a
+  data-driven approach that accelerates this process by learning the
+  values of the initial orbital frequency, <math
   display="inline"><msub><mi
   mathvariant="normal">Ω</mi><mn>0</mn></msub></math>, and radial
   velocity, <math display="inline"><msub><mover

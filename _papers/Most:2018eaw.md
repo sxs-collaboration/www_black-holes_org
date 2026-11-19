@@ -20,12 +20,12 @@ abstract: |
   laboratories. A crucial and long-standing question in this context
   is whether quarks are deconfined as a result of the dramatic
   increase in density and temperature following the merger. We present
-  the first fully general-relativistic simulations of merging neutron-
-  stars including quarks at finite temperatures that can be switched
-  off consistently in the equation of state. Within our approach, we
-  can determine clearly what signatures a quark-hadron phase
-  transition would leave in the gravitational-wave signal. We show
-  that if after the merger the conditions are met for a phase
+  the first fully general-relativistic simulations of merging
+  neutron-stars including quarks at finite temperatures that can be
+  switched off consistently in the equation of state. Within our
+  approach, we can determine clearly what signatures a quark-hadron
+  phase transition would leave in the gravitational-wave signal. We
+  show that if after the merger the conditions are met for a phase
   transition to take place at several times nuclear saturation
   density, they would lead to a postmerger signal considerably
   different from the one expected from the inspiral, that can only

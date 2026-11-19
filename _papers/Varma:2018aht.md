@@ -14,9 +14,9 @@ used_spec: true
 insp_recid: 1695415
 abstract: |
   We present accurate fits for the remnant properties of generically
-  precessing binary black holes, trained on large banks of numerical-
-  relativity simulations. We use Gaussian process regression to
-  interpolate the remnant mass, spin, and recoil velocity in the
+  precessing binary black holes, trained on large banks of
+  numerical-relativity simulations. We use Gaussian process regression
+  to interpolate the remnant mass, spin, and recoil velocity in the
   seven-dimensional parameter space of precessing black-hole binaries
   with mass ratios q≤2, and spin magnitudes χ1, χ2≤0.8. For precessing
   systems, our errors in estimating the remnant mass, spin magnitude,
@@ -30,7 +30,8 @@ abstract: |
   properties of aligned-spin systems with mass ratios q≤8, and spin
   magnitudes χ1, χ2≤0.8. As a byproduct, we also provide error
   estimates for all fitted quantities, which can be consistently
-  incorporated into current and future gravitational-wave parameter-
-  estimation analyses. Our model(s) are made publicly available
-  through a fast and easy-to-use Python module called surfinBH.
+  incorporated into current and future gravitational-wave
+  parameter-estimation analyses. Our model(s) are made publicly
+  available through a fast and easy-to-use Python module called
+  surfinBH.
 ---

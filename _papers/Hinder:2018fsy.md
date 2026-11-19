@@ -30,12 +30,12 @@ abstract: |
   Virgo inference analyses for high mass ratios and spins, we present
   here a synergistic approach to numerical-relativity: We combine SpEC
   and ET waveforms into complete inspiral-merger-ringdown waveforms,
-  taking advantage of the computational efficiency of the pseudo-
-  spectral code during the inspiral, and the robustness of the finite-
-  difference code at the merger. We validate our method against a case
-  where complete waveforms from both codes are available, compute
-  three new hybrid numerical-relativity waveforms, and compare them
-  with analytical waveform models currently used in LIGO and Virgo
-  science. All the waveforms and the hybridization code are publicly
-  available.
+  taking advantage of the computational efficiency of the
+  pseudo-spectral code during the inspiral, and the robustness of the
+  finite-difference code at the merger. We validate our method against
+  a case where complete waveforms from both codes are available,
+  compute three new hybrid numerical-relativity waveforms, and compare
+  them with analytical waveform models currently used in LIGO and
+  Virgo science. All the waveforms and the hybridization code are
+  publicly available.
 ---

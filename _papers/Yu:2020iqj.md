@@ -27,18 +27,18 @@ abstract: |
   evolution further to the merger to study the final spin-spin
   alignment. We generalize the effective potential theory to include
   orbital eccentricity, which allows us to efficiently evolve the
-  system in the early inspiral stages. We further find that the spin-
-  spin and spin-orbit alignments are correlated and the correlation is
-  determined by the initial spin-orbit angle. For systems with the
-  spin vectors initially in the orbital plane, the final spins
-  strongly disfavor an aligned configuration and could thus lead to a
-  greater value of the GW recoil than a uniform spin-spin alignment
-  would predict. Lastly, we study the maximum eccentricity excitation
-  that can be achieved during the LK process, including the effects of
-  gravitational-wave radiation. We find that when the tertiary mass is
-  a super-massive BH and the inner binary is massive, then even with
-  the maximum LK excitation, the residual eccentricity is typically
-  less than 0.1 when the binary's orbital frequency reaches 10 Hz, and
-  a decihertz detector would be necessary to follow such a system's
-  orbital evolution.
+  system in the early inspiral stages. We further find that the
+  spin-spin and spin-orbit alignments are correlated and the
+  correlation is determined by the initial spin-orbit angle. For
+  systems with the spin vectors initially in the orbital plane, the
+  final spins strongly disfavor an aligned configuration and could
+  thus lead to a greater value of the GW recoil than a uniform
+  spin-spin alignment would predict. Lastly, we study the maximum
+  eccentricity excitation that can be achieved during the LK process,
+  including the effects of gravitational-wave radiation. We find that
+  when the tertiary mass is a super-massive BH and the inner binary is
+  massive, then even with the maximum LK excitation, the residual
+  eccentricity is typically less than 0.1 when the binary's orbital
+  frequency reaches 10 Hz, and a decihertz detector would be necessary
+  to follow such a system's orbital evolution.
 ---

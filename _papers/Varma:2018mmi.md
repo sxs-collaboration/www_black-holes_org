@@ -21,13 +21,13 @@ abstract: |
   models of NR waveforms have been shown to be both fast and accurate.
   However, NR-based surrogate models are limited by the training
   waveforms’ length, which is typically about 20 orbits before merger.
-  We remedy this by hybridizing the NR waveforms using both post-
-  Newtonian and effective one-body waveforms for the early inspiral.
-  We present NRHybSur3dq8, a surrogate model for hybridized
+  We remedy this by hybridizing the NR waveforms using both
+  post-Newtonian and effective one-body waveforms for the early
+  inspiral. We present NRHybSur3dq8, a surrogate model for hybridized
   nonprecessing numerical relativity waveforms, that is valid for the
   entire LIGO band (starting at 20 Hz) for stellar mass binaries with
-  total masses as low as 2.25  M⊙. We include the ℓ≤4 and (5, 5) spin-
-  weighted spherical harmonic modes but not the (4, 1) or (4, 0)
+  total masses as low as 2.25  M⊙. We include the ℓ≤4 and (5, 5)
+  spin-weighted spherical harmonic modes but not the (4, 1) or (4, 0)
   modes. This model has been trained against hybridized waveforms
   based on 104 NR waveforms with mass ratios q≤8, and |χ1z|,|χ2z|≤0.8,
   where χ1z (χ2z) is the spin of the heavier (lighter) black hole in

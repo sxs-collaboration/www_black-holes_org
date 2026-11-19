@@ -20,8 +20,8 @@ abstract: |
   crustal activity itself into electromagnetic emission, including
   X-ray bursts and fast radio bursts. Here we provide a first glimpse
   of this process by coupling magneto-elastic dynamics simulations of
-  the crust to fully three-dimensional relativistic resistive force-
-  free electrodynamic simulations of the magnetosphere. Our
+  the crust to fully three-dimensional relativistic resistive
+  force-free electrodynamic simulations of the magnetosphere. Our
   simulations demonstrate that the elastodynamical motions of the
   surface launch a series of fast magnetosonic and Alfvén waves into
   the magnetosphere. These waves rapidly enter a nonlinear regime,

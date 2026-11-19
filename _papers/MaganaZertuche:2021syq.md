@@ -41,14 +41,13 @@ abstract: |
   modes to model based on their power contribution to the residual
   between numerical and model waveforms. We show that the all-mode
   strain mismatch improves by a factor of ∼10⁵ when using multimode
-  fitting as opposed to only
-  fitting the (2,±2,n) modes. Our most significant result
-  addresses a critical point that has been overlooked in the QNM
-  literature: the importance of matching the Bondi-van der Burg-
-  Metzner-Sachs (BMS) frame of the numerical waveform to that of the
-  QNM model. We show that by mapping the numerical waveforms—which
-  exhibit the memory effect—to a BMS frame known as the super rest
-  frame, there is an improvement of <math
+  fitting as opposed to only fitting the (2,±2,n) modes. Our most
+  significant result addresses a critical point that has been
+  overlooked in the QNM literature: the importance of matching the
+  Bondi-van der Burg-Metzner-Sachs (BMS) frame of the numerical
+  waveform to that of the QNM model. We show that by mapping the
+  numerical waveforms—which exhibit the memory effect—to a BMS frame
+  known as the super rest frame, there is an improvement of <math
   display="inline"><mo>∼</mo><msup><mn>10</mn><mn>5</mn></msup></math>
   in the all-mode strain mismatch compared to using a strain waveform
   whose BMS frame is not fixed. Furthermore, we find that by mapping

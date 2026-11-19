@@ -41,9 +41,9 @@ abstract: |
   magnitude faster than TEOBResumS-Dalí, bringing eccentric inference
   to the cost of current QC analyses. As a proof of principle, we
   analyze eleven GW events and focus on GW200129, strengthening its
-  evidence for eccentricity \(-\) a result supported by injection-
-  recovery studies with synthetic NR signals of eccentric, spin-
-  precessing BBHs. SEOBNRv6EPHM thus enables, for the first time,
+  evidence for eccentricity \(-\) a result supported by
+  injection-recovery studies with synthetic NR signals of eccentric,
+  spin-precessing BBHs. SEOBNRv6EPHM thus enables, for the first time,
   accurate and efficient GW analyses that jointly account for
   eccentricity and spin precession.
 ---

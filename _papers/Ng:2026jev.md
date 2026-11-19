@@ -32,6 +32,6 @@ abstract: |
   to substantially more neutron-rich ejecta. Our results demonstrate
   that currently unmodeled Tayler-Spruit dynamo action can
   qualitatively alter the rotational evolution, collapse prospects,
-  disk formation, and multimessenger signatures of long-lived neutron-
-  star merger remnants.
+  disk formation, and multimessenger signatures of long-lived
+  neutron-star merger remnants.
 ---

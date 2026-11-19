@@ -29,6 +29,6 @@ abstract: |
   favorable jet launching environments. Furthermore, neutrino
   luminosities are about 50%, 40%, and 30% higher for electron
   neutrino, electron antineutrino, and heavy-lepton neutrinos. In
-  contrast, we do not see any significant impacts due to electron-
-  positron annihilation.
+  contrast, we do not see any significant impacts due to
+  electron-positron annihilation.
 ---

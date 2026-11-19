@@ -21,8 +21,8 @@ abstract: |
   the eccentricity. Furthermore, we measure the decay of the orbital
   eccentricity during the inspiral and find reasonable agreement with
   post-Newtonian results. Finally, we measure the periastron advance
-  of non-spinning binary black holes, and we compare them to post-
-  Newtonian approximations. With the low uncertainty in the
+  of non-spinning binary black holes, and we compare them to
+  post-Newtonian approximations. With the low uncertainty in the
   measurement of the periastron advance, we positively detect
   deviations between fully numerical simulations and post-Newtonian
   calculations.

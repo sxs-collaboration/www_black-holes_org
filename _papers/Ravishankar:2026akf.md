@@ -25,8 +25,8 @@ abstract: |
   literature that NRSur7dq4's accuracy could be improved in the
   merger-ringdown portion of the waveform, which is particularly
   important for the analysis of high-mass binary black hole events.
-  Motivated by these observations, we construct NRSur7dq4v2, a multi-
-  domain extension of NRSur7dq4 in which overlapping temporal
+  Motivated by these observations, we construct NRSur7dq4v2, a
+  multi-domain extension of NRSur7dq4 in which overlapping temporal
   subdomains allow tighter, independent error control over the
   inspiral and merger-ringdown portions of the waveform before they
   are smoothly combined. To assess the new model's performance in the

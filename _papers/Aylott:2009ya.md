@@ -94,15 +94,15 @@ abstract: |
   analysis communities. We describe the results of the first NINJA
   analysis which focused on gravitational waveforms from binary black
   hole coalescence. Ten numerical relativity groups contributed
-  numerical data which were used to generate a set of gravitational-
-  wave signals. These signals were injected into a simulated data set,
-  designed to mimic the response of the Initial LIGO and Virgo
-  gravitational-wave detectors. Nine groups analysed this data using
-  search and parameter-estimation pipelines. Matched filter
-  algorithms, un-modelled-burst searches and Bayesian parameter-
-  estimation and model-selection algorithms were applied to the data.
-  We report the efficiency of these search methods in detecting the
-  numerical waveforms and measuring their parameters. We describe
-  preliminary comparisons between the different search methods and
-  suggest improvements for future NINJA analyses.
+  numerical data which were used to generate a set of
+  gravitational-wave signals. These signals were injected into a
+  simulated data set, designed to mimic the response of the Initial
+  LIGO and Virgo gravitational-wave detectors. Nine groups analysed
+  this data using search and parameter-estimation pipelines. Matched
+  filter algorithms, un-modelled-burst searches and Bayesian
+  parameter-estimation and model-selection algorithms were applied to
+  the data. We report the efficiency of these search methods in
+  detecting the numerical waveforms and measuring their parameters. We
+  describe preliminary comparisons between the different search
+  methods and suggest improvements for future NINJA analyses.
 ---

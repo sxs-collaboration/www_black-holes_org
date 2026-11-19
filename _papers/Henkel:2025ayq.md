@@ -23,10 +23,10 @@ abstract: |
   signals due to the duty cycle and maximum observing distance of
   gravitational wave detectors. It is thus imperative to be able to
   perform high-accuracy parameter inference of purely electromagnetic
-  detections. Here, we use a collection of ejecta formulae in an end-
-  to-end analysis to generate mock multi-wavelength kilonova signals
-  and recover the intrinsic merger parameters. By generating mock
-  light curves for a broad range of possible mergers and with a
+  detections. Here, we use a collection of ejecta formulae in an
+  end-to-end analysis to generate mock multi-wavelength kilonova
+  signals and recover the intrinsic merger parameters. By generating
+  mock light curves for a broad range of possible mergers and with a
   variety of ejecta models, and then performing parameter estimation
   with different ejecta models, we measure how reliably and
   consistently we can use the 'map' between intrinsic and outflow

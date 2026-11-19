@@ -30,8 +30,8 @@ abstract: |
   infinite number of BMS freedoms of numerical relativity simulations
   can crucially improve the waveform models that are used by
   gravitational wave detectors. We reiterate the fact that, with
-  memory effects and BMS symmetries, not only can these next-
-  generation numerical waveforms be used to observe never-before-seen
-  physics, but they can also be used to test GR and learn new
-  astrophysical information about our Universe.
+  memory effects and BMS symmetries, not only can these
+  next-generation numerical waveforms be used to observe
+  never-before-seen physics, but they can also be used to test GR and
+  learn new astrophysical information about our Universe.
 ---

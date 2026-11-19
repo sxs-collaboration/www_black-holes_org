@@ -17,9 +17,10 @@ used_spectre:
 abstract: |
   Accretion onto supermassive black holes (BHs) can launch
   relativistic outflows and jets that inject energy and momentum into
-  their surroundings. Understanding how such feedback shapes large-
-  scale accretion is key to bridging observations from galactic scales
-  (e.g., the Bondi radius, <math display="inline"><msub><mi>r</mi><mi
+  their surroundings. Understanding how such feedback shapes
+  large-scale accretion is key to bridging observations from galactic
+  scales (e.g., the Bondi radius, <math
+  display="inline"><msub><mi>r</mi><mi
   mathvariant="normal">B</mi></msub></math>) down to event horizon
   scales (<math display="inline"><msub><mi>r</mi><mi
   mathvariant="normal">g</mi></msub></math>), spanning five to six

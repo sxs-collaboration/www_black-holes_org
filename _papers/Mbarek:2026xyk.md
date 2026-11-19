@@ -22,17 +22,18 @@ abstract: |
   channel in this strongly radiative regime, where the current sheets
   thin to collisionless scales. Purely leptonic pair loading—including
   the resonant inverse-Compton scattering of soft photons—is
-  bottlenecked by rapid pitch-angle damping and the tendency of one-
-  photon magnetic conversion to populate low Landau levels. Once
+  bottlenecked by rapid pitch-angle damping and the tendency of
+  one-photon magnetic conversion to populate low Landau levels. Once
   protons reach mildly relativistic energies (γ\(_{p}\) ≳ 1.3),
-  however, inelastic proton–proton (pp) collisions inject large-pitch-
-  angle pions that drive π\(^{0}\) → 2γ → e\(^{±}\) cascades with
-  multiplicity Mcas≃4at B = 10\(^{15}\) G, supplying the perpendicular
-  momentum the leptonic channel cannot maintain. This hadronic route
-  dominates pair loading and channels most of the dissipated magnetic
-  energy into the e\(^{±}\) population that could power the nonthermal
-  emission emerging at larger radii. Charged-pion decay, modulated by
-  π\(^{±}\) synchrotron cooling, further seeds a nonthermal neutrino
-  tail up to ∼300 (σ\(_{p}\)/5) MeV, spectrally distinct from the
-  thermal cooling burst and detectable from sources within ∼100 kpc.
+  however, inelastic proton–proton (pp) collisions inject
+  large-pitch-angle pions that drive π\(^{0}\) → 2γ → e\(^{±}\)
+  cascades with multiplicity Mcas≃4at B = 10\(^{15}\) G, supplying the
+  perpendicular momentum the leptonic channel cannot maintain. This
+  hadronic route dominates pair loading and channels most of the
+  dissipated magnetic energy into the e\(^{±}\) population that could
+  power the nonthermal emission emerging at larger radii. Charged-pion
+  decay, modulated by π\(^{±}\) synchrotron cooling, further seeds a
+  nonthermal neutrino tail up to ∼300 (σ\(_{p}\)/5) MeV, spectrally
+  distinct from the thermal cooling burst and detectable from sources
+  within ∼100 kpc.
 ---

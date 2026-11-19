@@ -28,13 +28,13 @@ abstract: |
   display="inline"><mi>s</mi><mo>=</mo><mn>0</mn></math> Teukolsky
   equation that describes scalar fields evolving on a Kerr spacetime.
   To handle the Dirac delta, we expand the solution in spherical
-  harmonics and recast the sourced Teukolsky equation as a first-
-  order, one-dimensional symmetric hyperbolic system. This allows us
-  to derive the method’s numerical flux to correctly account for the
-  Dirac delta. As a result, our method achieves global spectral
-  accuracy even at the source’s location. To connect the near field to
-  future null infinity, we use the hyperboloidal layer method,
-  allowing us to supply trivial outer boundary conditions and
+  harmonics and recast the sourced Teukolsky equation as a
+  first-order, one-dimensional symmetric hyperbolic system. This
+  allows us to derive the method’s numerical flux to correctly account
+  for the Dirac delta. As a result, our method achieves global
+  spectral accuracy even at the source’s location. To connect the near
+  field to future null infinity, we use the hyperboloidal layer
+  method, allowing us to supply trivial outer boundary conditions and
   providing direct access to the far-field waveform. We document
   several numerical experiments where we test our method, including
   convergence tests against exact solutions, energy luminosities for
@@ -43,8 +43,8 @@ abstract: |
   We also compare two systems that arise from different choices of the
   first-order reduction variables, finding that certain reasonable
   choices are numerically problematic in practice. The methods
-  developed here may be beneficial when computing gravitational self-
-  force effects, where the regularization procedure has been developed
-  for the spherical harmonic modes and high accuracy is needed at the
-  location of the Dirac delta.
+  developed here may be beneficial when computing gravitational
+  self-force effects, where the regularization procedure has been
+  developed for the spherical harmonic modes and high accuracy is
+  needed at the location of the Dirac delta.
 ---

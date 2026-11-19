@@ -15,8 +15,8 @@ used_spec:
 used_spectre:
 abstract: |
   Neutrino flavor instabilities appear to be omnipresent in dense
-  astrophysical environments, thus presenting a challenge to large-
-  scale simulations of core-collapse supernovae and neutron star
+  astrophysical environments, thus presenting a challenge to
+  large-scale simulations of core-collapse supernovae and neutron star
   mergers (NSMs). Subgrid models offer a path forward, but require an
   accurate determination of the local outcome of such conversion
   phenomena. Focusing on “fast” instabilities, related to the

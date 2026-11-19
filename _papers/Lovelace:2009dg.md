@@ -37,7 +37,7 @@ abstract: |
   similar initial data; although spectral and puncture simulations use
   different gauge conditions, we find remarkably good agreement for
   our results in these two cases. We also compare our simulations with
-  the post-Newtonian trajectories and near-field energy-
-  momentum. [Abstract abbreviated; full abstract also mentions
-  additional results.]
+  the post-Newtonian trajectories and near-field energy-momentum.
+  [Abstract abbreviated; full abstract also mentions additional
+  results.]
 ---

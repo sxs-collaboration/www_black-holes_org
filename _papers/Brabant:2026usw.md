@@ -32,9 +32,9 @@ abstract: |
   resulting memory signals with ET and LISA through two applications.
   First, we apply our analysis to the multi-messenger event GW170817 -
   GRB 170817A - AT2017gfo. We find that the combined memory signal
-  from this event would have been detectable by ET with a signal-to-
-  noise ratio of 10.7 dominated by the nonlinear memory. We also
-  assess the detectability of the GRB memory across a synthetic
+  from this event would have been detectable by ET with a
+  signal-to-noise ratio of 10.7 dominated by the nonlinear memory. We
+  also assess the detectability of the GRB memory across a synthetic
   population of GRBs, and find that only extreme-energy and jointly
   favorable configurations could produce a detectable signal in ET.
   Together, these results demonstrate that while next-generation

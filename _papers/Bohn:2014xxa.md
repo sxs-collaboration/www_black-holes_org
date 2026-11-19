@@ -23,6 +23,6 @@ abstract: |
   and realistic images of collections of stars taking both lensing
   amplification and redshift into account. On large scales the lensing
   from inspiraling binaries resembles that of single BHs, but on small
-  scales the resulting images show complex and in some cases self-
-  similar structure across different angular scales.
+  scales the resulting images show complex and in some cases
+  self-similar structure across different angular scales.
 ---

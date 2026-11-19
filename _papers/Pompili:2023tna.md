@@ -33,13 +33,13 @@ insp_recid: 2647776
 used_spec: true
 used_spectre:
 abstract: |
-  We present SEOBNRv5HM, a more accurate and faster inspiral-merger-
-  ringdown gravitational waveform model for quasicircular, spinning,
-  nonprecessing binary black holes within the effective-one-body (EOB)
-  formalism. Compared to its predecessor, SEOBNRv4HM, the waveform
-  model (i) incorporates recent high-order post-Newtonian results in
-  the inspiral, with improved resummations, (ii) includes the
-  gravitational modes <math display="inline"><mo
+  We present SEOBNRv5HM, a more accurate and faster
+  inspiral-merger-ringdown gravitational waveform model for
+  quasicircular, spinning, nonprecessing binary black holes within the
+  effective-one-body (EOB) formalism. Compared to its predecessor,
+  SEOBNRv4HM, the waveform model (i) incorporates recent high-order
+  post-Newtonian results in the inspiral, with improved resummations,
+  (ii) includes the gravitational modes <math display="inline"><mo
   stretchy="false">(</mo><mo>ℓ</mo><mo>,</mo><mo
   stretchy="false">|</mo><mi>m</mi><mo stretchy="false">|</mo><mo
   stretchy="false">)</mo><mo>=</mo><mo

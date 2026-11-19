@@ -34,13 +34,13 @@ abstract: |
   merger. Moreover, the nearly-equal masses, moderate spins, and small
   number of orbits of GW150914 are especially straightforward and
   efficient to simulate with modern numerical-relativity codes. In
-  this paper, we report the modeling of GW150914 with numerical-
-  relativity simulations, using black-hole masses and spins consistent
-  with those inferred from LIGO’s measurement (Abbott et al LIGO
-  Scientific Collaboration, Virgo Collaboration 2016 Phys. Rev. Lett.
-  116 241102). In particular, we employ two independent numerical-
-  relativity codes that use completely different analytical and
-  numerical methods to model the same merging black holes and to
+  this paper, we report the modeling of GW150914 with
+  numerical-relativity simulations, using black-hole masses and spins
+  consistent with those inferred from LIGO’s measurement (Abbott et al
+  LIGO Scientific Collaboration, Virgo Collaboration 2016 Phys. Rev.
+  Lett. 116 241102). In particular, we employ two independent
+  numerical-relativity codes that use completely different analytical
+  and numerical methods to model the same merging black holes and to
   compute the emitted gravitational waveform, we find excellent
   agreement between the waveforms produced by the two independent
   codes. These results demonstrate the validity, impact, and potential

@@ -30,14 +30,14 @@ abstract: |
   scales in MHD regions, such as cyclotron and plasma frequencies. To
   make the scheme as robust as GRMHD codes, we construct necessary and
   sufficient conditions for a conserved state to be physically
-  admissible, and based on these construct a new physicality-
-  enforcement scheme. As an exact validation comparison, we formulate
-  and derive a full solution to dissipative two-fluid Bondi accretion
-  in general relativity. We then validate the equations against a
-  series of results from kinetic particle-in-cell models of black hole
-  accretion and magnetospheric dynamics, demonstrating that our
-  formulation and scheme can correctly capture major features relevant
-  for feedback on global scales of these solutions, including
-  dimensionless reconnection rates of order \(0.1\) and Braginskii-
-  like anisotropic pressures and heat fluxes.
+  admissible, and based on these construct a new
+  physicality-enforcement scheme. As an exact validation comparison,
+  we formulate and derive a full solution to dissipative two-fluid
+  Bondi accretion in general relativity. We then validate the
+  equations against a series of results from kinetic particle-in-cell
+  models of black hole accretion and magnetospheric dynamics,
+  demonstrating that our formulation and scheme can correctly capture
+  major features relevant for feedback on global scales of these
+  solutions, including dimensionless reconnection rates of order
+  \(0.1\) and Braginskii-like anisotropic pressures and heat fluxes.
 ---

@@ -25,14 +25,14 @@ abstract: |
   memory effects routinely and accurately. The gravitational-wave
   memory effect contains very low-frequency components, including a
   persistent offset. The presence of these components violates basic
-  assumptions about time-shift behavior underpinning standard data-
-  analysis techniques in gravitational-wave astronomy. This poses a
-  challenge to the analysis of waveform spectra: how to preserve the
+  assumptions about time-shift behavior underpinning standard
+  data-analysis techniques in gravitational-wave astronomy. This poses
+  a challenge to the analysis of waveform spectra: how to preserve the
   low-frequency characteristics when transforming a time-domain
   waveform to the frequency domain. To tackle this challenge, we
   revisit the preprocessing procedures applied to the waveforms that
-  contain memory effects. We find inconsistency between the zero-
-  frequency limit of displacement memory and the low-frequency
+  contain memory effects. We find inconsistency between the
+  zero-frequency limit of displacement memory and the low-frequency
   spectrum of the same memory preprocessed using the common scheme in
   literature. To resolve the inconsistency, we propose a new robust
   preprocessing scheme that produces the spectra of memory waveforms

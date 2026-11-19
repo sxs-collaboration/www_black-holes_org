@@ -13,8 +13,8 @@ used_spec:
 used_spectre:
 abstract: |
   A significant interest has emerged recently in assessing whether
-  collimated and ultrarelativistic outflows can be produced by a long-
-  lived remnant from a binary neutron star (BNS) merger, with
+  collimated and ultrarelativistic outflows can be produced by a
+  long-lived remnant from a binary neutron star (BNS) merger, with
   different approaches leading to different outcomes. To clarify some
   of the aspect of this process, we report the results of long-term
   (i.e., ∼110 ms) state-of-the-art general relativistic
@@ -37,6 +37,6 @@ abstract: |
   accelerates the occurrence of the breakout, yielding a larger
   electromagnetic luminosity. Given the mildly relativistic nature of
   these disk-driven breakout outflows, it is difficult to consider
-  them responsible for the jet phenomenology observed in short gamma-
-  ray bursts.
+  them responsible for the jet phenomenology observed in short
+  gamma-ray bursts.
 ---

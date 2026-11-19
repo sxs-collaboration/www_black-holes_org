@@ -17,8 +17,8 @@ abstract: |
   Simulations of neutron star–black hole (NSBH) binaries generally
   consider black holes with masses in the range (5–10)M⊙, where we
   expect to find most stellar mass black holes. The existence of lower
-  mass black holes, however, cannot be theoretically ruled out. Low-
-  mass black holes in binary systems with a neutron star companion
+  mass black holes, however, cannot be theoretically ruled out.
+  Low-mass black holes in binary systems with a neutron star companion
   could mimic neutron star–neutron star (NSNS) binaries, as they power
   similar gravitational waves and electromagnetic signals. To
   understand the differences and similarities between NSNS mergers and

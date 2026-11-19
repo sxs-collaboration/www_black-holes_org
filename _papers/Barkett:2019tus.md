@@ -16,12 +16,12 @@ abstract: |
   compact binary alter the orbital dynamics, imprinting a signature on
   the gravitational wave signal. Modeling this signal could be done
   with numerical-relativity simulations, but these are too
-  computationally expensive for many applications. Analytic post-
-  Newtonian treatments are limited by unknown higher-order nontidal
-  terms. This paper further builds upon the “tidal splicing” model in
-  which post-Newtonian tidal terms are “spliced” onto numerical
-  relativity simulations of black-hole binaries. We improve on
-  previous treatments of tidal splicing by including spherical
+  computationally expensive for many applications. Analytic
+  post-Newtonian treatments are limited by unknown higher-order
+  nontidal terms. This paper further builds upon the “tidal splicing”
+  model in which post-Newtonian tidal terms are “spliced” onto
+  numerical relativity simulations of black-hole binaries. We improve
+  on previous treatments of tidal splicing by including spherical
   harmonic modes beyond the (2,2) mode, expanding the post-Newtonian
   expressions for tidal effects to 2.5 order, including dynamical tide
   corrections, and adding a partial treatment of the spin-tidal

@@ -29,12 +29,12 @@ abstract: |
   numerical-relativity simulations) and correcting the amplitude
   during the late inspiral, merger and ringdown to account for the NS
   tidal disruption. In particular, we calibrate the amplitude
-  corrections using NSBH waveforms obtained with the numerical-
-  relativity spectral Einstein code (spec) and the sacra code. The
-  model was calibrated using simulations with NS masses in the range
-  1.2–1.4  M⊙, tidal deformabilities up to 4200 (for a 1.2  M⊙ NS),
-  and dimensionless BH spin magnitude up to 0.9. Based on the
-  simulations used and on checking that sensible waveforms are
+  corrections using NSBH waveforms obtained with the
+  numerical-relativity spectral Einstein code (spec) and the sacra
+  code. The model was calibrated using simulations with NS masses in
+  the range 1.2–1.4  M⊙, tidal deformabilities up to 4200 (for a
+  1.2  M⊙ NS), and dimensionless BH spin magnitude up to 0.9. Based on
+  the simulations used and on checking that sensible waveforms are
   produced, we recommend our model to be employed with a NS mass in
   the range 1–3  M⊙, tidal deformability 0–5000, and (dimensionless)
   BH spin magnitude up to 0.9. We also validate our model against two

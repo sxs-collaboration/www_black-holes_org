@@ -26,10 +26,10 @@ abstract: |
   particularly for the (anti)neutrino average opacity and net rate of
   absorption per baryon, even when average energies appear
   approximately thermal. At lower temperatures, MC results approach
-  the free-streaming limit. Our results demonstrate that energy-
-  averaged agreement with thermalized-neutrino assumptions does not
-  guarantee accurate weak interaction rates. Nonequilibrium aspects of
-  the neutrino distribution are therefore crucial for neutrino-
-  mediated microphysics such as composition evolution in the early
-  postmerger phase.
+  the free-streaming limit. Our results demonstrate that
+  energy-averaged agreement with thermalized-neutrino assumptions does
+  not guarantee accurate weak interaction rates. Nonequilibrium
+  aspects of the neutrino distribution are therefore crucial for
+  neutrino-mediated microphysics such as composition evolution in the
+  early postmerger phase.
 ---

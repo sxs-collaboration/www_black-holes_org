@@ -28,9 +28,9 @@ abstract: |
   waveforms for merging black holes, and other waveform catalogs, is
   the gravitational memory effect: a persistent, physical change to
   spacetime that is induced by the passage of transient radiation. We
-  find, however, that by exploiting the Bondi-van der Burg-Metzner-
-  Sachs (BMS) balance laws, which come from the extended BMS
-  transformations, we can correct the strain waveforms in the SXS
+  find, however, that by exploiting the Bondi-van der
+  Burg-Metzner-Sachs (BMS) balance laws, which come from the extended
+  BMS transformations, we can correct the strain waveforms in the SXS
   catalog to include the missing displacement memory. Our results show
   that these corrected waveforms satisfy the BMS balance laws to a
   much higher degree of accuracy. Furthermore, we find that these
