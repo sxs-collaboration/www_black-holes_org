@@ -2,6 +2,7 @@
 
 import argparse
 from dataclasses import dataclass, field
+import json
 from pathlib import Path
 import re
 from textwrap import fill
@@ -45,7 +46,7 @@ def re_delimit_dollars(s: str) -> str:
 # md_format_str.format(**locals())
 md_format_str = \
 """---
-title: "{title}"
+title: {title_str}
 authors:{authors_str}
 jref:{jref_str}
 doi:{doi_str}
@@ -116,13 +117,19 @@ def describe(resp):
     etal = " et al." if len(authors) > 1 else ""
     return f"\"{md['titles'][0]['title']}\" by {authors[0]['full_name']}{etal}"
 
+def yaml_str(s):
+    """Quote a string as a YAML double-quoted scalar, escaping any quotes,
+    backslashes, etc. Every JSON string is a valid YAML double-quoted string,
+    and plain text comes out as just "text"."""
+    return json.dumps(str(s), ensure_ascii=False)
+
 def format_authors(authors):
     """Format a list of author names as the value of the `authors:` key in
     md_format_str: a single quoted string for one author, otherwise a YAML
     list, one per line."""
     if len(authors) == 1:
-        return f" \"{authors[0]}\""
-    return "\n" + "\n".join([f"  - \"{a}\"" for a in authors])
+        return f" {yaml_str(authors[0])}"
+    return "\n" + "\n".join([f"  - {yaml_str(a)}" for a in authors])
 
 def format_jref(pub_infos):
     """Format a journal reference like 'Phys.Rev.D 114, 064077 (2026)' from a
@@ -161,21 +168,22 @@ def insp_resp_to_md(resp, used_spec=None, used_spectre=None):
     if (len(md['titles']) > 1):
         warn(f"More than 1 titles in {iid}; using first.")
     title = md['titles'][0]['title']
+    title_str = yaml_str(title)
     authors = [a['full_name'] for a in md['authors']]
     authors_str = format_authors(authors)
     jref = format_jref(md.get('publication_info', []))
-    jref_str = f" \"{jref}\"" if jref else ""
+    jref_str = f" {yaml_str(jref)}" if jref else ""
     date = md['earliest_date']
     if 'arxiv_eprints' in md:
         if (len(md['arxiv_eprints']) > 1):
             warn(f"More than 1 arxiv #s in {iid}; using first.")
-        arxiv_str = f" \"{md['arxiv_eprints'][0]['value']}\""
+        arxiv_str = f" {yaml_str(md['arxiv_eprints'][0]['value'])}"
     else:
         arxiv_str = ""
     if 'dois' in md:
         if (len(md['dois']) > 1):
             warn(f"More than 1 dois in {iid}; using first.")
-        doi_str = f" \"{md['dois'][0]['value']}\""
+        doi_str = f" {yaml_str(md['dois'][0]['value'])}"
     else:
         doi_str = ""
     if 'abstracts' in md:
