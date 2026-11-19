@@ -123,6 +123,16 @@ def yaml_str(s):
     and plain text comes out as just "text"."""
     return json.dumps(str(s), ensure_ascii=False)
 
+def format_abstract(abstract):
+    """Wrap an abstract as the indented body of the `abstract: |` block in
+    md_format_str. Never breaks lines at hyphens, since the line breaks render
+    as spaces on the site (e.g. "black- hole")."""
+    return fill(abstract,
+                initial_indent='  ',
+                subsequent_indent='  ',
+                break_long_words=False,
+                break_on_hyphens=False)
+
 def format_authors(authors):
     """Format a list of author names as the value of the `authors:` key in
     md_format_str: a single quoted string for one author, otherwise a YAML
@@ -189,11 +199,8 @@ def insp_resp_to_md(resp, used_spec=None, used_spectre=None):
     if 'abstracts' in md:
         if (len(md['abstracts']) > 1):
             warn(f"More than 1 abstracts in {iid}; using first.")
-        abstract_str = re_delimit_dollars(md['abstracts'][0]['value'])
-        abstract_str = fill(abstract_str,
-                            initial_indent='  ',
-                            subsequent_indent='  ',
-                            break_long_words=False)
+        abstract_str = format_abstract(
+            re_delimit_dollars(md['abstracts'][0]['value']))
     else:
         # Somehow there are INSPIRE records without abstracts... emit a warning
         # but continue with empty abstract string.
