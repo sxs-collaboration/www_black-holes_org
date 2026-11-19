@@ -7,7 +7,7 @@ from pathlib import Path
 from textwrap import fill
 from yaml import Loader
 
-from inspToMd import md_format_str
+from inspToMd import format_authors, md_format_str
 
 ############################################################
 
@@ -22,8 +22,11 @@ def rewrite_md(bibkey, spec=False, spectre=False, used=True):
     yamlMD = yaml.load_all(md_file.read_text(),
                            Loader=Loader).send(None)
 
-    yamlMD['authors_str'] = "\n" + "\n".join([f"  - \"{a}\"" for a in
-                                              yamlMD['authors']])
+    # A single author is stored as a plain string rather than a list
+    authors = yamlMD['authors']
+    if isinstance(authors, str):
+        authors = [authors]
+    yamlMD['authors_str'] = format_authors(authors)
 
     if yamlMD.get('jref', None):
         yamlMD['jref_str'] = f" \"{yamlMD['jref']}\""
