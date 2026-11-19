@@ -116,6 +116,14 @@ def describe(resp):
     etal = " et al." if len(authors) > 1 else ""
     return f"\"{md['titles'][0]['title']}\" by {authors[0]['full_name']}{etal}"
 
+def format_authors(authors):
+    """Format a list of author names as the value of the `authors:` key in
+    md_format_str: a single quoted string for one author, otherwise a YAML
+    list, one per line."""
+    if len(authors) == 1:
+        return f" \"{authors[0]}\""
+    return "\n" + "\n".join([f"  - \"{a}\"" for a in authors])
+
 def format_jref(pub_infos):
     """Format a journal reference like 'Phys.Rev.D 114, 064077 (2026)' from a
     list of INSPIRE publication_info entries. Uses the first entry that names a
@@ -154,10 +162,7 @@ def insp_resp_to_md(resp, used_spec=None, used_spectre=None):
         warn(f"More than 1 titles in {iid}; using first.")
     title = md['titles'][0]['title']
     authors = [a['full_name'] for a in md['authors']]
-    if len(authors) == 1:
-        authors_str = f" \"{authors[0]}\""
-    else:
-        authors_str = "\n" + "\n".join([f"  - \"{a}\"" for a in authors])
+    authors_str = format_authors(authors)
     jref = format_jref(md.get('publication_info', []))
     jref_str = f" \"{jref}\"" if jref else ""
     date = md['earliest_date']
