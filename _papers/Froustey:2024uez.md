@@ -29,8 +29,8 @@ abstract: |
   and perform a linear stability analysis to determine the
   characteristics of fast flavor instabilities across the simulation.
   We compare the results to local (centimeter-scale) three-dimensional
-  two-flavor simulations using either a moment method or a particle-
-  in-cell architecture. We get generally good agreement inthe
+  two-flavor simulations using either a moment method or a
+  particle-in-cell architecture. We get generally good agreement inthe
   instability growth rate and typical instability lengthscale,
   although the imperfections of the closure used in moment methods
   remain to be better understood.

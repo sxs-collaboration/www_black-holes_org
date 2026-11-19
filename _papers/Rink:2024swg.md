@@ -42,8 +42,8 @@ abstract: |
   complicating the modeling process. To overcome this issue, we
   introduce a domain decomposition approach to model the inspiral and
   merger-ringdown portion of the signal separately. The resulting
-  model can faithfully reproduce ppBHPT waveforms with a median time-
-  domain mismatch error of <math
+  model can faithfully reproduce ppBHPT waveforms with a median
+  time-domain mismatch error of <math
   display="inline"><mn>8</mn><mo>×</mo><msup><mn>10</mn><mrow><mo>-</mo><mn>5</mn></mrow></msup></math>.
   We then calibrate our model with numerical relativity (NR) data in
   the comparable mass regime (<math

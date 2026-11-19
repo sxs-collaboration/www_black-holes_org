@@ -38,12 +38,12 @@ abstract: |
   maps the center-of-mass charge to a mean of zero. We find that this
   new method is 20 times faster, and more correct when mapping to the
   superrest frame, than previous methods that relied on optimization
-  algorithms. Furthermore, in the course of developing this charge-
-  based frame fixing method, we compute the PN expression for the
-  Moreschi supermomentum to 3PN order without spins and 2PN order with
-  spins. This Moreschi supermomentum is effectively equivalent to the
-  energy flux or the null memory contribution at future null infinity
-  <math display="inline"><msup><mi
+  algorithms. Furthermore, in the course of developing this
+  charge-based frame fixing method, we compute the PN expression for
+  the Moreschi supermomentum to 3PN order without spins and 2PN order
+  with spins. This Moreschi supermomentum is effectively equivalent to
+  the energy flux or the null memory contribution at future null
+  infinity <math display="inline"><msup><mi
   mathvariant="script">I</mi><mo>+</mo></msup></math>. From this PN
   calculation, we also compute oscillatory (<math
   display="inline"><mi>m</mi><mo>≠</mo><mn>0</mn></math> modes) and

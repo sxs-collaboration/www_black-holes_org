@@ -46,8 +46,8 @@ abstract: |
   stretchy="false">{</mo><mn>2</mn><mo>,</mo><mn>3</mn><mo>,</mo><mn>4</mn><mo
   stretchy="false">}</mo><mo stretchy="false">)</mo></math>, and (5,
   5). When compared against 156 eccentric Simulating eXtreme
-  Spacetimes NR waveforms, gwNRHME_NRSur_q4 achieves median frequency-
-  domain mismatches (computed using the Advanced LIGO design
+  Spacetimes NR waveforms, gwNRHME_NRSur_q4 achieves median
+  frequency-domain mismatches (computed using the Advanced LIGO design
   sensitivity) of <math
   display="inline"><mo>∼</mo><mn>9</mn><mo>×</mo><msup><mn>10</mn><mrow><mo>-</mo><mn>5</mn></mrow></msup></math>,
   with a standard deviation of <math

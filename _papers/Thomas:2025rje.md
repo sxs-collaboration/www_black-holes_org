@@ -36,10 +36,10 @@ abstract: |
   NRSur7dq4Remnant_NN requires <math display="inline"><mi
   mathvariant="script">O</mi><mo
   stretchy="false">(</mo><msup><mn>10</mn><mn>4</mn></msup><mo
-  stretchy="false">)</mo></math> training data, so neural-network-
-  based surrogates are ideal for speeding up models that support such
-  large training datasets, but at the moment cannot directly be
-  applied to numerical relativity catalogs that are <math
+  stretchy="false">)</mo></math> training data, so
+  neural-network-based surrogates are ideal for speeding up models
+  that support such large training datasets, but at the moment cannot
+  directly be applied to numerical relativity catalogs that are <math
   display="inline"><mi mathvariant="script">O</mi><mo
   stretchy="false">(</mo><msup><mn>10</mn><mn>3</mn></msup><mo
   stretchy="false">)</mo></math> in size. The optimization strategy is

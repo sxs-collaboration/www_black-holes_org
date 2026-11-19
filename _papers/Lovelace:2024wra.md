@@ -40,9 +40,9 @@ insp_recid: 2836751
 used_spec:
 used_spectre: true
 abstract: |
-  Binary black holes are the most abundant source of gravitational-
-  wave observations. Gravitational-wave observatories in the next
-  decade will require tremendous increases in the accuracy of
+  Binary black holes are the most abundant source of
+  gravitational-wave observations. Gravitational-wave observatories in
+  the next decade will require tremendous increases in the accuracy of
   numerical waveforms modeling binary black holes, compared to today’s
   state of the art. One approach to achieving the required accuracy is
   using spectral-type methods that scale to many processors. Using the

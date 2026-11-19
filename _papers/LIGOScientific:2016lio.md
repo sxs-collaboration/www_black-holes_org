@@ -27,11 +27,11 @@ abstract: |
   waveform models that allow for parametrized general-relativity
   violations during the inspiral and merger phases, we perform
   quantitative tests on the gravitational-wave phase in the dynamical
-  regime and we determine the first empirical bounds on several high-
-  order post-Newtonian coefficients. We constrain the graviton Compton
-  wavelength, assuming that gravitons are dispersed in vacuum in the
-  same way as particles with mass, obtaining a 90%-confidence lower
-  bound of 1013  km. In conclusion, within our statistical
+  regime and we determine the first empirical bounds on several
+  high-order post-Newtonian coefficients. We constrain the graviton
+  Compton wavelength, assuming that gravitons are dispersed in vacuum
+  in the same way as particles with mass, obtaining a 90%-confidence
+  lower bound of 1013  km. In conclusion, within our statistical
   uncertainties, we find no evidence for violations of general
   relativity in the genuinely strong-field regime of gravity.
 ---

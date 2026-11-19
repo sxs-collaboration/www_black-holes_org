@@ -43,7 +43,7 @@ abstract: |
   calculations confirm that an eccentric, aligned-spin model is
   preferred over a quasicircular precessing-spin model. Our study
   highlights the complex nature of GW signals from eccentric,
-  precessing-spin binaries and the need for readily usable inspiral-
-  merger-ringdown eccentric, spin-precessing waveform models for
-  unbiased parameter estimation.
+  precessing-spin binaries and the need for readily usable
+  inspiral-merger-ringdown eccentric, spin-precessing waveform models
+  for unbiased parameter estimation.
 ---

@@ -27,10 +27,10 @@ abstract: |
   and a three-mode interaction—emerge in the fully nonlinear regime
   and can indeed channel inverse energy cascades by inducing resonant
   and antidamping (transient) nonlinear instabilities. We further
-  demonstrate a “laminar” to “turbulent” transition for the largest-
-  possible angular structure in general relativity, whereas finer
-  structures remain persistently turbulent. Our results reveal the
-  impact and generality of these nonlinear interactions
+  demonstrate a “laminar” to “turbulent” transition for the
+  largest-possible angular structure in general relativity, whereas
+  finer structures remain persistently turbulent. Our results reveal
+  the impact and generality of these nonlinear interactions
   (instabilities), which can be key to understanding observations
   ranging from cosmological to kilometer scales. We anticipate that
   our Letter will shed new light on nonlinear gravitational phenomena

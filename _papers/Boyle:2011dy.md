@@ -20,9 +20,10 @@ abstract: |
   shown that optimal initial orbital frequencies depend roughly
   linearly on the mass of the binary, and therefore useful accuracy
   criteria must depend explicitly on the mass. The results indicate
-  that accurate estimation of the parameters of stellar-mass black-
-  hole binaries in Advanced LIGO data or calibration of waveforms for
-  detection will require much longer numerical simulations than are
-  currently available or more accurate post-Newtonian approximations
-  -- or both -- especially for comparable-mass systems with high spin.
+  that accurate estimation of the parameters of stellar-mass
+  black-hole binaries in Advanced LIGO data or calibration of
+  waveforms for detection will require much longer numerical
+  simulations than are currently available or more accurate
+  post-Newtonian approximations -- or both -- especially for
+  comparable-mass systems with high spin.
 ---

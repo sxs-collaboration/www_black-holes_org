@@ -20,8 +20,8 @@ abstract: |
   precise waveforms, but are typically too computationally expensive
   to produce waveforms with enough orbits to cover the whole frequency
   band of gravitational-wave observatories. Accordingly, it is
-  important to be able to hybridize NR waveforms with analytic, post-
-  Newtonian (PN) waveforms, which are accurate during the early
+  important to be able to hybridize NR waveforms with analytic,
+  post-Newtonian (PN) waveforms, which are accurate during the early
   inspiral phase. We show that to build such hybrids, it is crucial to
   both fix the Bondi-Metzner-Sachs (BMS) frame of the NR waveforms to
   match that of PN theory, and optimize over the PN parameters to
@@ -45,8 +45,8 @@ abstract: |
   the simulations, the matching window for spin-aligned systems should
   be at least 5 orbits long and end at least 15 orbits before merger.
   For precessing systems, the errors are larger than for spin-aligned
-  cases. The errors are likely limited by the absence of precession-
-  related spin-spin PN terms. Using <math
+  cases. The errors are likely limited by the absence of
+  precession-related spin-spin PN terms. Using <math
   display="inline"><msup><mn>10</mn><mn>5</mn></msup><mi>M</mi></math>
   long NR waveforms, we find that there is no optimal choice of the
   matching window within this time span, because the hybridization

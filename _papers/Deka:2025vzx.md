@@ -19,12 +19,12 @@ abstract: |
   gravitational waves (GWs) promises to shed light on a host of
   astrophysical and cosmological questions. However, extracting the
   parameters of the lens from the modulated GWs requires accurate
-  modeling of the lensing amplification factor, accounting for wave-
-  optics effects. Analytic solutions to the lens equation have not
-  been found to date, except for a handful of simplistic lens models.
-  While numerical solutions to this equation have been developed, the
-  time and computational resources required to evaluate the
-  amplification factor numerically make large-scale parameter
+  modeling of the lensing amplification factor, accounting for
+  wave-optics effects. Analytic solutions to the lens equation have
+  not been found to date, except for a handful of simplistic lens
+  models. While numerical solutions to this equation have been
+  developed, the time and computational resources required to evaluate
+  the amplification factor numerically make large-scale parameter
   estimation of the lens (and source) parameters prohibitive. On the
   other hand, surrogate modeling of GWs has proven to be a powerful
   tool to accurately, and rapidly, produce GW templates at arbitrary

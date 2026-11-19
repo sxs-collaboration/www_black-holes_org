@@ -29,6 +29,6 @@ abstract: |
   signals, their successes, limitations, and likely future areas of
   improvements. Finally, we will consider the role that these models
   play in the robust interpretation of BHNS observations and how
-  current model limitations impact what we can learn from multi-
-  messenger observations of BHNS binaries.
+  current model limitations impact what we can learn from
+  multi-messenger observations of BHNS binaries.
 ---

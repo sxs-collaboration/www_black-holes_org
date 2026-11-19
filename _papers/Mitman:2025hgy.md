@@ -30,20 +30,21 @@ abstract: |
   wave as well as what the amplitudes of these excitations are. In
   this work, we develop an algorithm to systematically extract QNMs
   from the ringdown of black hole merger simulations. Our algorithm
-  improves upon previous ones in three ways: it fits over the two-
-  sphere, enabling a complete model of the strain; it performs a
+  improves upon previous ones in three ways: it fits over the
+  two-sphere, enabling a complete model of the strain; it performs a
   reverse search in time for QNMs using a more robust nonlinear least
-  squares routine called <code>VarPro</code>; and it checks the variance of QNM
-  amplitudes, which we refer to as “stability,” over an interval
-  matching the natural timescale of each QNM. Using this algorithm, we
-  not only demonstrate the stability of a multitude of QNMs and their
-  overtones across the parameter space of quasicircular, nonprecessing
-  binary black holes, but we also identify new quadratic QNMs that may
-  be detectable in the near future using ground-based interferometers.
-  Furthermore, we provide evidence which suggests that the source of
-  remnant black hole perturbations is roughly independent of the
-  overtone index in a given angular harmonic across binary parameter
-  space, at least for overtones with <math
+  squares routine called <code>VarPro</code>; and it checks the
+  variance of QNM amplitudes, which we refer to as “stability,” over
+  an interval matching the natural timescale of each QNM. Using this
+  algorithm, we not only demonstrate the stability of a multitude of
+  QNMs and their overtones across the parameter space of
+  quasicircular, nonprecessing binary black holes, but we also
+  identify new quadratic QNMs that may be detectable in the near
+  future using ground-based interferometers. Furthermore, we provide
+  evidence which suggests that the source of remnant black hole
+  perturbations is roughly independent of the overtone index in a
+  given angular harmonic across binary parameter space, at least for
+  overtones with <math
   display="inline"><mi>n</mi><mo>≲</mo><mn>2</mn></math>. This finding
   may hint at the spatiotemporal structure of ringdown perturbations
   in black hole coalescences, as well as the regime of validity of

@@ -22,9 +22,9 @@ abstract: |
   computational performance and input physics uncertainties, such as
   the neutron star equation of state. In this work, we expand the
   range of nuclear phenomenology efficiently available to simulations
-  by introducing a new analytic parametrization of cold, beta-
-  equilibrated matter that is based on the relativistic enthalpy. We
-  show that the new enthalpy parametrization can capture a range of
+  by introducing a new analytic parametrization of cold,
+  beta-equilibrated matter that is based on the relativistic enthalpy.
+  We show that the new enthalpy parametrization can capture a range of
   nuclear behavior, including strong phase transitions. We implement
   the enthalpy parametrization in the spectre code, simulate isolated
   neutron stars, and compare performance to the commonly used spectral

@@ -28,8 +28,8 @@ abstract: |
   distributions as used in the training set. Interestingly, while the
   model's performance is mediocre for an axisymmetric distribution
   dataset derived by solving the discretized Boltzmann transport
-  equation under 1D CCSN background, imposing an artificial non-
-  axisymmetry substantially improves the performance. We also find
+  equation under 1D CCSN background, imposing an artificial
+  non-axisymmetry substantially improves the performance. We also find
   that for the flavor-equilibrated angular distributions, although our
   ML model trained based solely on ELN inputs performs poorly when the
   true crossings depend on the post-equilibrated angular distributions

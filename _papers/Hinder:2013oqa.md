@@ -74,14 +74,14 @@ abstract: |
   extracting astrophysical information from them. We describe the
   results of the first stage of the NRAR project, which focused on
   producing an initial set of numerical waveforms from binary black
-  holes with moderate mass ratios and spins, as well as one non-
-  spinning binary configuration which has a mass ratio of 10. All of
-  the numerical waveforms are analysed in a uniform and consistent
+  holes with moderate mass ratios and spins, as well as one
+  non-spinning binary configuration which has a mass ratio of 10. All
+  of the numerical waveforms are analysed in a uniform and consistent
   manner, with numerical errors evaluated using an analysis code
-  created by members of the NRAR collaboration. We compare previously-
-  calibrated, non-precessing analytical waveforms, notably the
-  effective-one-body (EOB) and phenomenological template families, to
-  the newly-produced numerical waveforms. We find that when the
+  created by members of the NRAR collaboration. We compare
+  previously-calibrated, non-precessing analytical waveforms, notably
+  the effective-one-body (EOB) and phenomenological template families,
+  to the newly-produced numerical waveforms. We find that when the
   binary's total mass is ∼100–200M⊙, current EOB and phenomenological
   models of spinning, non-precessing binary waveforms have overlaps
   above 99% (for advanced LIGO) with all of the non-precessing-binary

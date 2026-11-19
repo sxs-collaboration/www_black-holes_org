@@ -31,14 +31,15 @@ abstract: |
   strangeness conversion can generate a large \(β\)-imbalance, after
   which slow \(β\)-equilibration bottlenecks strangeness relaxation.
   Rather than decaying exponentially, the coupled system consequently
-  exhibits dynamically important algebraic decay in a far-from-
-  equilibrium regime. At the \(\rm keV\) temperatures expected during
-  inspiral, this nonlinear response produces a broad enhancement of
-  the effective bulk viscosity, reaching
+  exhibits dynamically important algebraic decay in a
+  far-from-equilibrium regime. At the \(\rm keV\) temperatures
+  expected during inspiral, this nonlinear response produces a broad
+  enhancement of the effective bulk viscosity, reaching
   \(\sim10^{31}\,\mathrm{g\,cm^{-1}\,s^{-1}}\) for \(320\) Hz
   oscillations. A phenomenological estimate of continuous inspiral
   dissipation yields gravitational-wave phase shifts up to
-  \(\sim0.14\) rad for neutron stars with hyperonic cores. Self-
-  consistent, far-from-equilibrium strangeness transport may therefore
-  provide a dynamical probe of hyperons in neutron-star interiors.
+  \(\sim0.14\) rad for neutron stars with hyperonic cores.
+  Self-consistent, far-from-equilibrium strangeness transport may
+  therefore provide a dynamical probe of hyperons in neutron-star
+  interiors.
 ---

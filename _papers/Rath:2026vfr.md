@@ -26,22 +26,22 @@ abstract: |
   the treatment of neutrino transport and interaction rates. In this
   work, we assess the thermodynamic conditions under which neutrinos
   decouple from matter and show the effect of charged-current
-  absorption, quasi-elastic scattering on nucleons and nuclei, pair-
-  production processes, and inelastic neutrino-electron scattering for
-  electron neutrinos, electron antineutrinos, and heavy-lepton
-  neutrinos in the different thermodynamical conditions sampled by a
-  simulation using an energy-dependent Monte Carlo neutrino transport.
-  We first estimate opacities in the post-merger remnant assuming
-  neutrinos in equilibria with the fluid, and find results consistent
-  with previous studies performed on simulations using a gray two-
-  moment scheme. We note the very distinct regions in which nucleon-
-  nucleon Bremmstrahlung and electron-positron annihilation are active
-  (high and low density regions, respectively). We then evaluate
-  opacities using the actual distribution function of neutrinos within
-  a Monte Carlo simulation. We show greatly increased pair
-  annihilation rates in cold, low-density regions, especially for
-  heavy-lepton neutrinos. We also show that inelastic scattering on
-  electrons, which has not been included in merger simulations so far,
-  makes important contributions to the thermalization of heavy-lepton
-  neutrinos.
+  absorption, quasi-elastic scattering on nucleons and nuclei,
+  pair-production processes, and inelastic neutrino-electron
+  scattering for electron neutrinos, electron antineutrinos, and
+  heavy-lepton neutrinos in the different thermodynamical conditions
+  sampled by a simulation using an energy-dependent Monte Carlo
+  neutrino transport. We first estimate opacities in the post-merger
+  remnant assuming neutrinos in equilibria with the fluid, and find
+  results consistent with previous studies performed on simulations
+  using a gray two-moment scheme. We note the very distinct regions in
+  which nucleon-nucleon Bremmstrahlung and electron-positron
+  annihilation are active (high and low density regions,
+  respectively). We then evaluate opacities using the actual
+  distribution function of neutrinos within a Monte Carlo simulation.
+  We show greatly increased pair annihilation rates in cold,
+  low-density regions, especially for heavy-lepton neutrinos. We also
+  show that inelastic scattering on electrons, which has not been
+  included in merger simulations so far, makes important contributions
+  to the thermalization of heavy-lepton neutrinos.
 ---

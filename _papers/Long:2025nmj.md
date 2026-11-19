@@ -18,8 +18,8 @@ insp_recid: 2944862
 used_spec: true
 used_spectre:
 abstract: |
-  The study of unbound binary–black-hole encounters provides a gauge-
-  invariant approach to exploring strong-field gravitational
+  The study of unbound binary–black-hole encounters provides a
+  gauge-invariant approach to exploring strong-field gravitational
   interactions in two-body systems, which can subsequently inform
   waveform models for bound orbits. In this work, we present 60 new
   highly accurate numerical relativity (NR) simulations of black-hole
@@ -28,8 +28,8 @@ abstract: |
   configurations with unequal masses, up to a mass ratio of 10. We
   perform the first direct comparison of scattering angles computed
   using different NR codes, finding good agreement. We compare our NR
-  scattering angle results to the post-Minkowskian-based effective-
-  one-body (EOB) closed-form models SEOB-PM and <math
+  scattering angle results to the post-Minkowskian-based
+  effective-one-body (EOB) closed-form models SEOB-PM and <math
   display="inline"><msub><mi>w</mi><mrow><mi>EOB</mi></mrow></msub></math>,
   finding less than 5% deviation except near the scatter-capture
   separatrix. Comparisons with the post-Newtonian-based EOB evolution

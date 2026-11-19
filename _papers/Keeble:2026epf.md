@@ -39,6 +39,7 @@ abstract: |
   nonlinear response from our numerical relativity simulations. Our
   numerical-relativity results and their semi-analytic extension
   provide a basis for generic homogeneous radiative perturbations of
-  Kerr at second order, with applications to dynamical tides, near-
-  extremal dynamics, and second-order gravitational self-force theory.
+  Kerr at second order, with applications to dynamical tides,
+  near-extremal dynamics, and second-order gravitational self-force
+  theory.
 ---

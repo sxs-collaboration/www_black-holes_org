@@ -24,7 +24,7 @@ abstract: |
   parametrized by the spin of the background black hole and the
   perturbation parameter . We find that we can differentiate the
   presence of a pure Kerr spacetime from a spacetime with a dCS
-  perturbation using the shadow, allowing in part for a null-
-  hypothesis test of general relativity. We then consider these
+  perturbation using the shadow, allowing in part for a
+  null-hypothesis test of general relativity. We then consider these
   results in the context of the event horizon telescope.
 ---

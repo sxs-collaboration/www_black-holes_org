@@ -24,13 +24,13 @@ abstract: |
   We implement the "fixing-the-equations" approach [Phys.Rev.D 96
   (2017) 8, 084043] in spectre, an NR code using a pseudo-spectral
   discontinuous Galerkin scheme, to produce long and accurate NR
-  waveforms in the well-known shift-symmetric version of scalar Gauss-
-  Bonnet (sGB) gravity. To achieve this, we introduce a new family of
-  comoving driver equations that exploits the approximate symmetries
-  of quasicircular binary systems and is designed to recover the exact
-  (quasi-)stationary solutions of the fully-coupled theory. We
-  validate our single black hole (BH) solutions against analytic
-  predictions and show that, even for binary BHs in the early
+  waveforms in the well-known shift-symmetric version of scalar
+  Gauss-Bonnet (sGB) gravity. To achieve this, we introduce a new
+  family of comoving driver equations that exploits the approximate
+  symmetries of quasicircular binary systems and is designed to
+  recover the exact (quasi-)stationary solutions of the fully-coupled
+  theory. We validate our single black hole (BH) solutions against
+  analytic predictions and show that, even for binary BHs in the early
   inspiral, the intrinsic BH quantities are relatively insensitive to
   the timescales entering the driver equation. Attention is given to
   the prescription of driver equations for tensors, for which we give
@@ -42,6 +42,6 @@ abstract: |
   methods for eccentricity reduction and wave extraction with Cauchy
   Characteristic Evolution to simulate systems with eccentricity
   \(\lesssim 10^{-3}\). We obtain waveforms with phase errors
-  \(\lesssim \mathcal{O}(1) \, \mathrm{rad}\) over almost 40 GW-
-  cycles, which naturally incorporate memory contributions.
+  \(\lesssim \mathcal{O}(1) \, \mathrm{rad}\) over almost 40
+  GW-cycles, which naturally incorporate memory contributions.
 ---

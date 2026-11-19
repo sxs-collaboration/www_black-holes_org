@@ -26,10 +26,10 @@ abstract: |
   developed surrogate models based on high-accuracy numerical
   relativity (NR) simulations provide ideal models for constraining
   physical parameters describing these heavy black hole merger events.
-  In this paper, we first demonstrate the viability of these multi-
-  modal surrogate models as reliable parameter estimation tools. We
-  show that within a fully Bayesian framework, NR surrogates can help
-  extract additional information from GW observations that is
+  In this paper, we first demonstrate the viability of these
+  multi-modal surrogate models as reliable parameter estimation tools.
+  We show that within a fully Bayesian framework, NR surrogates can
+  help extract additional information from GW observations that is
   inaccessible to traditional models. We demonstrate this by analyzing
   a set of synthetic signals with NR surrogate templates and comparing
   against contemporary approximate models. We then consider the case

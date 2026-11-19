@@ -41,8 +41,8 @@ abstract: |
   and recoil carry nontrivial imprints of eccentricity that are both
   physically informative and more challenging to model, yet remain
   less developed than in the quasicircular case. We present two new
-  models trained on numerical-relativity (NR) simulations of unequal-
-  mass, nonspinning eccentric binary black holes:
+  models trained on numerical-relativity (NR) simulations of
+  unequal-mass, nonspinning eccentric binary black holes:
   NRSurE_q4NoSpin_Remnant, which predicts remnant properties, and
   NRSurE_q4NoSpin_Dynamics, a time-domain surrogate for the evolution
   of eccentricity and mean anomaly. Both models are trained on NR

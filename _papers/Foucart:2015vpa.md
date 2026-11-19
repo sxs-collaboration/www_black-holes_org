@@ -35,23 +35,24 @@ abstract: |
   neutron rich. The spatial distribution of the neutrinos is
   significantly affected by relativistic effects, due to large
   velocities and curvature in the regions of strongest emission. Over
-  the short time scale evolved, we do not observe purely neutrino-
-  driven outflows. However, a small amount of material (3×10-4M⊙) is
-  ejected in the polar region during the circularization of the disk.
-  Most of that material is ejected early in the formation of the disk,
-  and is fairly neutron rich (electron fraction Ye∼0.15–0.25). Through
-  r-process nucleosynthesis, that material should produce high-opacity
-  lanthanides in the polar region, and could thus affect the light
-  curve of radioactively powered electromagnetic transients. We also
-  show that by the end of the simulation, while the bulk of the disk
-  remains neutron rich (Ye∼0.15–0.2 and decreasing), its outer layers
-  have a higher electron fraction: 10% of the remaining mass has
-  Ye>0.3. As that material would be the first to be unbound by disk
-  outflows on longer time scales, and as composition evolution is
-  slower at later times, the changes in Ye experienced during the
-  formation phase of the disk could have an impact on nucleosynthesis
-  outputs from neutrino-driven and viscously driven outflows. Finally,
-  we find that the effective viscosity due to momentum transport by
-  neutrinos is unlikely to have a strong effect on the growth of the
-  magnetorotational instability in the post-merger accretion disk.
+  the short time scale evolved, we do not observe purely
+  neutrino-driven outflows. However, a small amount of material
+  (3×10-4M⊙) is ejected in the polar region during the circularization
+  of the disk. Most of that material is ejected early in the formation
+  of the disk, and is fairly neutron rich (electron fraction
+  Ye∼0.15–0.25). Through r-process nucleosynthesis, that material
+  should produce high-opacity lanthanides in the polar region, and
+  could thus affect the light curve of radioactively powered
+  electromagnetic transients. We also show that by the end of the
+  simulation, while the bulk of the disk remains neutron rich
+  (Ye∼0.15–0.2 and decreasing), its outer layers have a higher
+  electron fraction: 10% of the remaining mass has Ye>0.3. As that
+  material would be the first to be unbound by disk outflows on longer
+  time scales, and as composition evolution is slower at later times,
+  the changes in Ye experienced during the formation phase of the disk
+  could have an impact on nucleosynthesis outputs from neutrino-driven
+  and viscously driven outflows. Finally, we find that the effective
+  viscosity due to momentum transport by neutrinos is unlikely to have
+  a strong effect on the growth of the magnetorotational instability
+  in the post-merger accretion disk.
 ---

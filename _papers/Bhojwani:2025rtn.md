@@ -26,9 +26,9 @@ abstract: |
   learning models that achieve significant speed-up in simulating
   complex dynamics. We introduce a neural-operator-based ''subgrid
   black hole'' that learns the small-scale local dynamics and embeds
-  it within the direct multi-level simulations. Trained on small-
-  domain (general relativistic) magnetohydrodynamic data, the model
-  predicts the unresolved dynamics needed to supply boundary
+  it within the direct multi-level simulations. Trained on
+  small-domain (general relativistic) magnetohydrodynamic data, the
+  model predicts the unresolved dynamics needed to supply boundary
   conditions and fluxes at coarser levels across timesteps, enabling
   stable long-horizon rollouts without hand-crafted closures. Thanks
   to the great speedup in fine-scale evolution, our approach for the

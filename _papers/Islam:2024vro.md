@@ -33,9 +33,9 @@ abstract: |
   <math display="inline"><mo>-</mo><mn>4</mn></math>. Finally, using
   both plunge geodesic and radiation-reaction-driven orbits, we
   perform a series of numerical experiments to understand the origin
-  of the tails in BBH simulations. Our results suggest that the late-
-  time tails are strongly excited in eccentric BBH systems when the
-  smaller black hole is in the neighborhood of the apocenter, as
+  of the tails in BBH simulations. Our results suggest that the
+  late-time tails are strongly excited in eccentric BBH systems when
+  the smaller black hole is in the neighborhood of the apocenter, as
   opposed to any structure in the strong field of the larger black
   hole. Our analysis framework is publicly available through the
   <code>gwtails</code> python package.

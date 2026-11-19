@@ -35,6 +35,6 @@ abstract: |
   combine validated NR-faithful accuracy with a fully differentiable,
   GPU-accelerated inference pipeline, enabling gradient-based
   inference approaches via automatic differentiation including Fisher
-  information matrices, GPU-accelerated nested sampling, gradient-
-  based MCMC and importance sampling.
+  information matrices, GPU-accelerated nested sampling,
+  gradient-based MCMC and importance sampling.
 ---

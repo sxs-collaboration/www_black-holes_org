@@ -13,8 +13,8 @@ used_spectre:
 abstract: |
   Binary systems with comparable masses and a surrounding accretion
   disk can accrete gas through spiral accretion streams penetrating
-  the central cavity formed by tidal interactions. Using three-
-  dimensional Newtonian magnetohydrodynamics simulations, we
+  the central cavity formed by tidal interactions. Using
+  three-dimensional Newtonian magnetohydrodynamics simulations, we
   investigate the possibility of a magnetically arrested accretion
   flow through the cavity. Rather than solely continuously feeding the
   binary through spiral accretion streams, the accretion is regulated

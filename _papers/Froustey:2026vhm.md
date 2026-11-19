@@ -20,12 +20,12 @@ abstract: |
   Determining where, when, and how neutrino flavor oscillations must
   be included in large-scale simulations of hot and dense
   astrophysical environments is an enduring challenge that must be
-  tackled to obtain accurate predictions. Using an angular moment-
-  based linear stability analysis framework, we examine the different
-  kinds of flavor instabilities that can take place in the context of
-  the postprocessing of a neutron star merger simulation, with a
-  particular focus on the collisional flavor instability and a careful
-  assessment of several commonly used approximations. First,
+  tackled to obtain accurate predictions. Using an angular
+  moment-based linear stability analysis framework, we examine the
+  different kinds of flavor instabilities that can take place in the
+  context of the postprocessing of a neutron star merger simulation,
+  with a particular focus on the collisional flavor instability and a
+  careful assessment of several commonly used approximations. First,
   neglecting anisotropies of the neutrino field, we investigate the
   extent to which commonly used monoenergetic growth rates reproduce
   the results obtained from a full multienergy treatment. Contrary to

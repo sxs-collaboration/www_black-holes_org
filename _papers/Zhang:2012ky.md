@@ -20,11 +20,11 @@ abstract: |
   potential associated with the quasi-Kinnersley transverse frame.
   These coordinates are invariants of the spacetime and can be used to
   unambiguously fix the outstanding spin-boost freedom associated with
-  the quasi-Kinnersley frame (resulting in a preferred quasi-
-  Kinnersley tetrad (QKT)). In the limit of small perturbations about
-  a Kerr spacetime, these coordinates and QKT reduce to Boyer-
-  Lindquist coordinates and the Kinnersley tetrad, irrespective of the
-  simulation gauge choice. We explore the properties of this
+  the quasi-Kinnersley frame (resulting in a preferred
+  quasi-Kinnersley tetrad (QKT)). In the limit of small perturbations
+  about a Kerr spacetime, these coordinates and QKT reduce to
+  Boyer-Lindquist coordinates and the Kinnersley tetrad, irrespective
+  of the simulation gauge choice. We explore the properties of this
   construction both analytically and numerically, and we gain insights
   regarding the propagation of radiation described by a super-Poynting
   vector. We also quantify in detail the peeling properties of the

@@ -26,17 +26,17 @@ abstract: |
   display="inline"><mrow><mn>3</mn><mo>+</mo><mn>1</mn></mrow></math>
   dimensions, Phys. Rev. D 108, 024041 (2023)] we have tested the idea
   in a toy model of a scalar charge in a fixed circular geodesic orbit
-  around a Schwarzschild black hole, solving for the massless Klein-
-  Gordon field in <math
+  around a Schwarzschild black hole, solving for the massless
+  Klein-Gordon field in <math
   display="inline"><mrow><mn>3</mn><mo>+</mo><mn>1</mn></mrow></math>
   dimensions on the spectre platform. Here we take the significant
-  further step of allowing the orbit to evolve radiatively, in a self-
-  consistent manner, under the effect of back-reaction from the scalar
-  field. We compute the inspiral orbit and the emitted scalar-field
-  waveform, showing a good agreement with perturbative calculations in
-  the adiabatic approximation. We also demonstrate how our simulations
-  accurately resolve postadiabatic effects (for which we do not have
-  perturbative results). In this work we focus on quasicircular
-  inspirals. Our implementation is publicly accessible in the spectre
-  numerical relativity code.
+  further step of allowing the orbit to evolve radiatively, in a
+  self-consistent manner, under the effect of back-reaction from the
+  scalar field. We compute the inspiral orbit and the emitted
+  scalar-field waveform, showing a good agreement with perturbative
+  calculations in the adiabatic approximation. We also demonstrate how
+  our simulations accurately resolve postadiabatic effects (for which
+  we do not have perturbative results). In this work we focus on
+  quasicircular inspirals. Our implementation is publicly accessible
+  in the spectre numerical relativity code.
 ---

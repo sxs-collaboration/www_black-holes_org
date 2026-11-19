@@ -33,21 +33,22 @@ abstract: |
   for the full inspiral-merger-ringdown process of coalescing
   binaries, as well as for dynamical captures and scattering
   encounters. The model is built within the effective-one-body (EOB)
-  framework, and it employs novel resummations of the radiation-
-  reaction force and waveform modes. We validate its accuracy through
-  comparisons against 592 QC, 319 eccentric, one dynamical capture,
-  and two scattering SXS NR waveforms, and through scattering-angle
-  comparisons against 61 SXS NR simulations. For QC and small-
-  eccentricity binaries, its accuracy is comparable to previous-
-  generation SEOBNRv5 models. For highly eccentric systems, however,
-  SEOBNRv6EHM attains unprecedented accuracy, with waveform mismatches
-  remaining below or close to 2% across the total mass range <math
+  framework, and it employs novel resummations of the
+  radiation-reaction force and waveform modes. We validate its
+  accuracy through comparisons against 592 QC, 319 eccentric, one
+  dynamical capture, and two scattering SXS NR waveforms, and through
+  scattering-angle comparisons against 61 SXS NR simulations. For QC
+  and small-eccentricity binaries, its accuracy is comparable to
+  previous-generation SEOBNRv5 models. For highly eccentric systems,
+  however, SEOBNRv6EHM attains unprecedented accuracy, with waveform
+  mismatches remaining below or close to 2% across the total mass
+  range <math
   display="inline"><mrow><mn>20</mn><mi>–</mi><mn>200</mn><msub><mrow><mi>M</mi></mrow><mrow><mo
   stretchy="false">⊙</mo></mrow></msub></mrow></math> for
   eccentricities up to <math
   display="inline"><mo>∼</mo><mn>0.9</mn></math> at 14 periastron
   passages before merger. Additionally, SEOBNRv6EHM achieves waveform
-  generation wall times that are 2–8 times faster than other state-of-
-  the-art EOB eccentric models, enabling efficient and accurate
-  applications in GW astronomy.
+  generation wall times that are 2–8 times faster than other
+  state-of-the-art EOB eccentric models, enabling efficient and
+  accurate applications in GW astronomy.
 ---

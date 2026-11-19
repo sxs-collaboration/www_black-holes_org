@@ -19,10 +19,10 @@ insp_recid: 2047333
 used_spec: true
 used_spectre: true
 abstract: |
-  We propose a new approach toward reconstructing the late-time near-
-  horizon geometry of merging binary black holes, and toward computing
-  gravitational-wave echoes from exotic compact objects. A binary
-  black-hole merger spacetime can be divided by a timelike
+  We propose a new approach toward reconstructing the late-time
+  near-horizon geometry of merging binary black holes, and toward
+  computing gravitational-wave echoes from exotic compact objects. A
+  binary black-hole merger spacetime can be divided by a timelike
   hypersurface into a black-hole perturbation (BHP) region (in which
   the spacetime geometry can be approximated by homogeneous linear
   perturbations of the final Kerr black hole) and a nonlinear region.

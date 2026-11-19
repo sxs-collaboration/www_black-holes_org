@@ -26,6 +26,6 @@ abstract: |
   mass ratios, the binaries pass through resonances in one to two
   resonant cycles, and we find no discernible effects on the orbital
   evolution. We also compute the decay of eccentricity during the
-  inspiral and find good agreement with the leading order post-
-  Newtonian prediction.
+  inspiral and find good agreement with the leading order
+  post-Newtonian prediction.
 ---

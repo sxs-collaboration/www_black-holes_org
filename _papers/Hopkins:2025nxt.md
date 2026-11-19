@@ -28,8 +28,8 @@ abstract: |
   variable but continuous in space-and-time dilation/stretch factor
   \(a({\bf x},\,t)\). This extends previous well-studied approaches
   (including reduced-speed-of-light and binary orbital dynamics
-  methods), and ensures that the system comes to correct local steady-
-  state solutions, and derive criteria that the dilation
+  methods), and ensures that the system comes to correct local
+  steady-state solutions, and derive criteria that the dilation
   factor/timesteps/resolution must obey to ensure good behavior. We
   present a variety of generalizations to different physics or
   coupling scales. Compared to previous approaches, this method makes

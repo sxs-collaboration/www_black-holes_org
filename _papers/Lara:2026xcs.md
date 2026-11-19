@@ -29,16 +29,16 @@ abstract: |
   to produce the longest waveforms in the literature for a genuine
   beyond-GR theory, thus bringing NR methods for alternative theories
   of gravity closer to the state-of-the-art in GR. For concreteness,
-  we focus on the well-known shift-symmetric version of scalar Gauss-
-  Bonnet gravity, a theory postulating the existence of an additional
-  dynamical scalar and describing black holes (BHs) different from the
-  Kerr solution. We extract the gravitational and scalar waveforms at
-  future null infinity for equal-mass, nonspinning, eccentricity-
-  reduced BH binaries, and quantify the phase errors to be
-  \(\lesssim\) 1 rad after 40+ GW cycles (20+ orbits). We also show
-  that the GW phase corrections in this alternative theory are
-  distinguishable from Einstein's theory and lead to an earlier
-  coalescence time than in GR. Obtaining such waveforms is a stepping
-  stone to perform precise comparisons with Post-Newtonian theory and
-  to calibrate waveform models beyond GR.
+  we focus on the well-known shift-symmetric version of scalar
+  Gauss-Bonnet gravity, a theory postulating the existence of an
+  additional dynamical scalar and describing black holes (BHs)
+  different from the Kerr solution. We extract the gravitational and
+  scalar waveforms at future null infinity for equal-mass,
+  nonspinning, eccentricity-reduced BH binaries, and quantify the
+  phase errors to be \(\lesssim\) 1 rad after 40+ GW cycles (20+
+  orbits). We also show that the GW phase corrections in this
+  alternative theory are distinguishable from Einstein's theory and
+  lead to an earlier coalescence time than in GR. Obtaining such
+  waveforms is a stepping stone to perform precise comparisons with
+  Post-Newtonian theory and to calibrate waveform models beyond GR.
 ---

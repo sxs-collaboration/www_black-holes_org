@@ -25,7 +25,7 @@ abstract: |
   numerically the behavior of merging, nearly extremal black holes.
   Specifically, using an improved initial-data method suitable for
   binary black holes with nearly extremal spins, we simulate the
-  inspiral (through 12.5 orbits), merger and ringdown of two equal-
-  mass black holes with equal spins of magnitude 0.95 antialigned with
-  the orbital angular momentum.
+  inspiral (through 12.5 orbits), merger and ringdown of two
+  equal-mass black holes with equal spins of magnitude 0.95
+  antialigned with the orbital angular momentum.
 ---
