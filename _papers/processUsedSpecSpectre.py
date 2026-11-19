@@ -7,7 +7,7 @@ from pathlib import Path
 from textwrap import fill
 from yaml import Loader
 
-from inspToMd import format_authors, md_format_str
+from inspToMd import format_authors, md_format_str, yaml_str
 
 ############################################################
 
@@ -22,6 +22,8 @@ def rewrite_md(bibkey, spec=False, spectre=False, used=True):
     yamlMD = yaml.load_all(md_file.read_text(),
                            Loader=Loader).send(None)
 
+    yamlMD['title_str'] = yaml_str(yamlMD['title'])
+
     # A single author is stored as a plain string rather than a list
     authors = yamlMD['authors']
     if isinstance(authors, str):
@@ -29,17 +31,17 @@ def rewrite_md(bibkey, spec=False, spectre=False, used=True):
     yamlMD['authors_str'] = format_authors(authors)
 
     if yamlMD.get('jref', None):
-        yamlMD['jref_str'] = f" \"{yamlMD['jref']}\""
+        yamlMD['jref_str'] = f" {yaml_str(yamlMD['jref'])}"
     else:
         yamlMD['jref_str'] = ""
 
     if yamlMD.get('doi', None):
-        yamlMD['doi_str'] = f" \"{yamlMD['doi']}\""
+        yamlMD['doi_str'] = f" {yaml_str(yamlMD['doi'])}"
     else:
         yamlMD['doi_str'] = ""
 
     if yamlMD.get('arxiv', None):
-        yamlMD['arxiv_str'] = f" \"{yamlMD['arxiv']}\""
+        yamlMD['arxiv_str'] = f" {yaml_str(yamlMD['arxiv'])}"
     else:
         yamlMD['arxiv_str'] = ""
 
