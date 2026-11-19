@@ -4,10 +4,9 @@ import argparse
 from warnings import warn
 import yaml
 from pathlib import Path
-from textwrap import fill
 from yaml import Loader
 
-from inspToMd import format_authors, md_format_str, yaml_str
+from inspToMd import format_abstract, format_authors, md_format_str, yaml_str
 
 ############################################################
 
@@ -48,10 +47,7 @@ def rewrite_md(bibkey, spec=False, spectre=False, used=True):
     yamlMD['iid'] = yamlMD['insp_recid']
     yamlMD['used_spec_str'] = " true" if yamlMD.get('used_spec', False) else ""
     yamlMD['used_spectre_str'] = " true" if yamlMD.get('used_spectre', False) else ""
-    yamlMD['abstract_str'] = fill(yamlMD['abstract'],
-                                  initial_indent='  ',
-                                  subsequent_indent='  ',
-                                  break_long_words=False)
+    yamlMD['abstract_str'] = format_abstract(yamlMD['abstract'])
 
     # Modify the desired flag. Exactly one of spec, spectre was set
     which_key = 'used_spec_str' if spec else 'used_spectre_str'
