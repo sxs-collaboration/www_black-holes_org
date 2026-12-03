@@ -6,7 +6,7 @@ import yaml
 from pathlib import Path
 from yaml import Loader
 
-from inspToMd import format_abstract, format_authors, md_format_str, yaml_str
+from inspToMd import format_md
 
 ############################################################
 
@@ -21,40 +21,10 @@ def rewrite_md(bibkey, spec=False, spectre=False, used=True):
     yamlMD = yaml.load_all(md_file.read_text(),
                            Loader=Loader).send(None)
 
-    yamlMD['title_str'] = yaml_str(yamlMD['title'])
-
-    # A single author is stored as a plain string rather than a list
-    authors = yamlMD['authors']
-    if isinstance(authors, str):
-        authors = [authors]
-    yamlMD['authors_str'] = format_authors(authors)
-
-    if yamlMD.get('jref', None):
-        yamlMD['jref_str'] = f" {yaml_str(yamlMD['jref'])}"
-    else:
-        yamlMD['jref_str'] = ""
-
-    if yamlMD.get('doi', None):
-        yamlMD['doi_str'] = f" {yaml_str(yamlMD['doi'])}"
-    else:
-        yamlMD['doi_str'] = ""
-
-    if yamlMD.get('arxiv', None):
-        yamlMD['arxiv_str'] = f" {yaml_str(yamlMD['arxiv'])}"
-    else:
-        yamlMD['arxiv_str'] = ""
-
-    yamlMD['iid'] = yamlMD['insp_recid']
-    yamlMD['used_spec_str'] = " true" if yamlMD.get('used_spec', False) else ""
-    yamlMD['used_spectre_str'] = " true" if yamlMD.get('used_spectre', False) else ""
-    yamlMD['abstract_str'] = format_abstract(yamlMD['abstract'])
-
     # Modify the desired flag. Exactly one of spec, spectre was set
-    which_key = 'used_spec_str' if spec else 'used_spectre_str'
-    yamlMD[which_key] = " true" if used else ""
+    yamlMD['used_spec' if spec else 'used_spectre'] = used
 
-    with open(md_file, 'w') as f:
-            f.write(md_format_str.format(**yamlMD))
+    md_file.write_text(format_md(yamlMD))
 
 if __name__ == "__main__":
     help = """Set used_spec or used_spectre to true or false in one or more

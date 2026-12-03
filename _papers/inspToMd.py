@@ -41,9 +41,7 @@ def re_delimit_dollars(s: str) -> str:
     # capture groups, which is why we want \2 as the content of the math group
     return dollar_math_pat.sub(r'\\(\2\\)', s)
 
-# The format of the markdown file. This would be an f-string, except we want to
-# be able to reuse it. To interpolate local variables into it, you can do
-# md_format_str.format(**locals())
+# The format of the markdown file. Use `format_md` to fill it in.
 md_format_str = \
 """---
 title: {title_str}
@@ -52,9 +50,10 @@ jref:{jref_str}
 doi:{doi_str}
 date: {date}
 arxiv:{arxiv_str}
-insp_recid: {iid}
+insp_recid: {insp_recid}
 used_spec:{used_spec_str}
 used_spectre:{used_spectre_str}
+no_auto_update:{no_auto_update_str}
 abstract: |
 {abstract_str}
 ---
@@ -164,52 +163,79 @@ def format_jref(pub_infos):
         ref += f" ({p['year']})"
     return ref
 
-def insp_resp_to_md(resp, used_spec=None, used_spectre=None):
+def opt_str(s):
+    """Format an optional string value for md_format_str: ' "s"' if present,
+    otherwise '' (an empty YAML value)."""
+    return f" {yaml_str(s)}" if s else ""
+
+def format_md(paper):
+    """Produce the markdown file contents for a paper from a dict of its front
+    matter values, with the same keys as the file (e.g. as loaded from an
+    existing file with yaml). Missing optional values are left empty."""
+    authors = paper['authors']
+    # A single author is stored as a plain string rather than a list
+    if isinstance(authors, str):
+        authors = [authors]
+    no_auto_update = paper.get('no_auto_update')
+    return md_format_str.format(
+        title_str=yaml_str(paper['title']),
+        authors_str=format_authors(authors),
+        jref_str=opt_str(paper.get('jref')),
+        doi_str=opt_str(paper.get('doi')),
+        date=paper['date'],
+        arxiv_str=opt_str(paper.get('arxiv')),
+        insp_recid=paper['insp_recid'],
+        used_spec_str=" true" if paper.get('used_spec') else "",
+        used_spectre_str=" true" if paper.get('used_spectre') else "",
+        no_auto_update_str=(f" [{', '.join(no_auto_update)}]"
+                            if no_auto_update else ""),
+        abstract_str=format_abstract(paper.get('abstract') or ''),
+    )
+
+def insp_resp_to_md(resp, existing=None):
     """Take a single JSON response from INSPIRE (one element of the list
     returned by `sxs.utilities.inspire.query`) and produce a markdown string to
-    be written to a file. The optional arguments `used_spec` and `used_spectre`
-    will set the corresponding values in the markdown."""
+    be written to a file. `existing` is the front matter of the paper's file
+    already on disk, if any: its used_spec and used_spectre flags are kept, as
+    are the values of any fields listed in its `no_auto_update`."""
 
     iid = resp['id']
     md = resp['metadata']
     if (len(md['texkeys']) > 1):
         warn(f"More than 1 texkeys in {iid}; using first.")
-    texkey = md['texkeys'][0]
     if (len(md['titles']) > 1):
         warn(f"More than 1 titles in {iid}; using first.")
-    title = md['titles'][0]['title']
-    title_str = yaml_str(title)
-    authors = [a['full_name'] for a in md['authors']]
-    authors_str = format_authors(authors)
-    jref = format_jref(md.get('publication_info', []))
-    jref_str = f" {yaml_str(jref)}" if jref else ""
-    date = md['earliest_date']
+    paper = {
+        'title': md['titles'][0]['title'],
+        'authors': [a['full_name'] for a in md['authors']],
+        'jref': format_jref(md.get('publication_info', [])),
+        'date': md['earliest_date'],
+        'insp_recid': iid,
+    }
     if 'arxiv_eprints' in md:
         if (len(md['arxiv_eprints']) > 1):
             warn(f"More than 1 arxiv #s in {iid}; using first.")
-        arxiv_str = f" {yaml_str(md['arxiv_eprints'][0]['value'])}"
-    else:
-        arxiv_str = ""
+        paper['arxiv'] = md['arxiv_eprints'][0]['value']
     if 'dois' in md:
         if (len(md['dois']) > 1):
             warn(f"More than 1 dois in {iid}; using first.")
-        doi_str = f" {yaml_str(md['dois'][0]['value'])}"
-    else:
-        doi_str = ""
+        paper['doi'] = md['dois'][0]['value']
     if 'abstracts' in md:
         if (len(md['abstracts']) > 1):
             warn(f"More than 1 abstracts in {iid}; using first.")
-        abstract_str = format_abstract(
-            re_delimit_dollars(md['abstracts'][0]['value']))
+        paper['abstract'] = re_delimit_dollars(md['abstracts'][0]['value'])
     else:
         # Somehow there are INSPIRE records without abstracts... emit a warning
         # but continue with empty abstract string.
         warn(f"No abstract for {iid}; using empty string.")
-        abstract_str = ''
-    used_spec_str = " true" if used_spec else ""
-    used_spectre_str = " true" if used_spectre else ""
 
-    return md_format_str.format(**locals())
+    if existing:
+        # Keep the flags and any hand-edited fields from the file on disk
+        for key in ['used_spec', 'used_spectre', 'no_auto_update',
+                    *(existing.get('no_auto_update') or [])]:
+            paper[key] = existing.get(key)
+
+    return format_md(paper)
 
 def write_insp_resp_to_md(responses, summary=None, check_recids=True):
     """Take a JSON response from INSPIRE (e.g. return from
@@ -237,17 +263,13 @@ def write_insp_resp_to_md(responses, summary=None, check_recids=True):
             summary.problem(f"Didn't find a texkey in {resp['id']}; skipping!")
             continue
 
-        # Try to get values of used_spec and used_spectre if something is
-        # available on disk
-        extra_args = {}
+        # Keep some values (used_spec, etc.) from the file on disk, if any
+        existing = None
         md_file = Path(f"{texkey}.md")
         if md_file.exists():
             try:
-                yamlMD = yaml.load_all(md_file.read_text(),
-                                       Loader=Loader).send(None)
-                used_keys = {k: yamlMD.get(k)
-                             for k in ['used_spec', 'used_spectre']}
-                extra_args.update(used_keys)
+                existing = yaml.load_all(md_file.read_text(),
+                                         Loader=Loader).send(None)
             except:
                 summary.problem(f"Couldn't read `{md_file}` as yaml")
 
@@ -256,7 +278,7 @@ def write_insp_resp_to_md(responses, summary=None, check_recids=True):
                 summary.problem(
                     f"recid {resp['id']} in file OTHER than `{texkey}.md`")
 
-        new_text = insp_resp_to_md(resp, **extra_args)
+        new_text = insp_resp_to_md(resp, existing)
         if not md_file.exists():
             summary.new.append((texkey, describe(resp)))
         elif md_file.read_text() != new_text:
