@@ -10,6 +10,7 @@ arxiv: "1606.04855"
 insp_recid: 1469395
 used_spec: true
 used_spectre:
+no_auto_update: [authors]
 abstract: |
   We report the observation of a gravitational-wave signal produced by
   the coalescence of two stellar-mass black holes. The signal,

@@ -10,6 +10,7 @@ arxiv: "1606.01262"
 insp_recid: 1467402
 used_spec: true
 used_spectre:
+no_auto_update: [authors]
 abstract: |
   We compare GW150914 directly to simulations of coalescing binary
   black holes in full general relativity, including several performed

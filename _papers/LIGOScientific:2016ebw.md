@@ -10,6 +10,7 @@ arxiv: "1611.07531"
 insp_recid: 1499839
 used_spec: true
 used_spectre:
+no_auto_update: [authors]
 abstract: |
   Parameter estimates of GW150914 were obtained using Bayesian
   inference, based on three semi-analytic waveform models for binary

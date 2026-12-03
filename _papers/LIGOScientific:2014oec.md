@@ -11,6 +11,7 @@ arxiv: "1401.0939"
 insp_recid: 1276073
 used_spec: true
 used_spectre:
+no_auto_update: [authors]
 abstract: |
   The Numerical INJection Analysis (NINJA) project is a collaborative
   effort between members of the numerical relativity and

@@ -10,6 +10,7 @@ arxiv: "1602.03841"
 insp_recid: 1421154
 used_spec: true
 used_spectre:
+no_auto_update: [authors]
 abstract: |
   The LIGO detection of GW150914 provides an unprecedented opportunity
   to study the two-body motion of a compact-object binary in the
