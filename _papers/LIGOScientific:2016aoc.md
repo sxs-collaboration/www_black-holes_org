@@ -10,6 +10,7 @@ arxiv: "1602.03837"
 insp_recid: 1421100
 used_spec: true
 used_spectre:
+no_auto_update: [authors]
 abstract: |
   On September 14, 2015 at 09:50:45 UTC the two detectors of the Laser
   Interferometer Gravitational-Wave Observatory simultaneously

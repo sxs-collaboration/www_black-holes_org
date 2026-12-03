@@ -11,6 +11,7 @@ arxiv: "2509.08054"
 insp_recid: 2968387
 used_spec: true
 used_spectre:
+no_auto_update: [authors]
 abstract: |
   The gravitational-wave signal GW250114 was observed by the two LIGO
   detectors with a network matched-filter signal-to-noise ratio of 80.

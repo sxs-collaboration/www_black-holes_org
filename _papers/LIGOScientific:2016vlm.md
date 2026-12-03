@@ -10,6 +10,7 @@ arxiv: "1602.03840"
 insp_recid: 1421135
 used_spec: true
 used_spectre:
+no_auto_update: [authors]
 abstract: |
   On September 14, 2015, the Laser Interferometer Gravitational-Wave
   Observatory (LIGO) detected a gravitational-wave transient
