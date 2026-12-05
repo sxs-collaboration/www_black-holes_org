@@ -14,6 +14,7 @@ arxiv: "2407.04682"
 insp_recid: 2804946
 used_spec: true
 used_spectre:
+no_auto_update:
 abstract: |
   We investigate the late-time tail behavior in gravitational waves
   from merging eccentric binary black holes (BBH) using black hole
@@ -38,5 +39,5 @@ abstract: |
   the smaller black hole is in the neighborhood of the apocenter, as
   opposed to any structure in the strong field of the larger black
   hole. Our analysis framework is publicly available through the
-  <code>gwtails</code> python package.
+  gwtails python package.
 ---
