@@ -24,7 +24,7 @@ doi:
 date: 2026-12-11
 arxiv: "2612.18088"
 insp_recid: 3241515
-used_spec:
+used_spec: true
 used_spectre:
 no_auto_update:
 abstract: |
