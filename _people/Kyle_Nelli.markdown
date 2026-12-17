@@ -1,7 +1,7 @@
 ---
 name: Kyle Nelli
 lastname: Nelli
-group: students
+group: alumni
 position: PhD Candidate
 institution: California Institute of Technology
 advisor: Saul A. Teukolsky
