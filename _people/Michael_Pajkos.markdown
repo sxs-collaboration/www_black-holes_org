@@ -1,7 +1,7 @@
 ---
 name: Michael Pajkos 
 lastname: Pajkos
-group: postdocs
+group: alumni
 position: Postdoctoral Researcher
 address: Cahill Center for Astronomy and Astrophysics
 institution: California Institute of Technology

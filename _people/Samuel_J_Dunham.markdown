@@ -1,7 +1,7 @@
 ---
 name: Samuel J. Dunham
 lastname: Dunham
-group: postdocs
+group: alumni
 position: Postdoctoral Scholar
 institution: California Institute of Technology (Caltech)
 advisor: Elias Most

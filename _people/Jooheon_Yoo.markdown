@@ -1,7 +1,7 @@
 ---
 name: Jooheon Yoo
 lastname: Yoo
-group: students
+group: alumni
 position: PhD Candidate
 institution: Cornell University
 advisor: Saul A. Teukolsky
