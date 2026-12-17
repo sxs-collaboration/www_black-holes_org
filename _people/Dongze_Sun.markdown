@@ -1,21 +1,20 @@
 ---
 name: Dongze Sun
 lastname: Sun
-group: students
-position: PhD Candidate
-institution: California Institute of Technology
-advisor: Saul A. Teukolsky
+group: postdocs
+position: postdoc
+institution: Max Planck Institute for Gravitational Physics
+advisor: Harald Pfeiffer
 phone:
-email: dzsun@caltech.edu
-address: 360 Cahill
-specialties: Numerical Relativity, binary black holes, waveforms, post-Newtonian
+email: dongze.sun@aei.mpg.de
+address: 
+specialties: Numerical Relativity, post-Newtonian, waveform modeling
 ---
 
 ##### Research Projects
 
-I focus on various aspects of binary black holes, including waveform hybridization, boundary conditions for numerical relativity, post-newtonian calculations, and numerical algorithms.
+My research focuses on black-hole dynamics in strong gravity. I develop strong-field matching methods that connect analytical theory with numerical relativity, aiming to determine intrinsic black-hole parameters and study perturbations, tidal response, and nonlinear interactions directly from the spacetime geometry. Alongside this work, I use analytical and numerical approaches to construct long, accurate gravitational waveforms and investigate the limits of analytical approximations, supporting the interpretation of current and future gravitational-wave observations.
 
 ##### Biography
 
-I received a BS in Physics from Wuhan University, China, in 2020.
-Now I am a PhD candidate at Caltech under Saul Teukolsky.
+I received my B.S. in Physics from Wuhan University in 2020, and my Ph.D. in Physics from Caltech in 2026, under the supervision of Prof. Saul Teukolsky. The title of my thesis was “Toward LISA-Accurate Binary-Black-Hole Waveforms: Waveform Hybridization and Strong-Field Matching.” After graduation, I worked as a quantitative research intern in finance. In October 2026, I joined the Max Planck Institute for Gravitational Physics as a postdoctoral researcher.
