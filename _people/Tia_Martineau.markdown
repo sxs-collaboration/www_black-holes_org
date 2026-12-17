@@ -1,18 +1,17 @@
 ---
 name: Tia Martineau
 lastname: Martineau
-group: students
-position: PhD Candidate
-address: 9 Library Way
-institution: University of New Hampshire
-email: tia.martineau@unh.edu
+group: faculty
+position: Assistant Teaching Professor
+address: 11 Hills Beach Rd
+institution: University of New England
+email: tmartineau1@une.edu
 website: https://www.tiamartineau.com/
 phone:
-advisor: Francois Foucart
+advisor:
 specialties: Numerical Relativity, black hole-neutron star (BHNS) binaries, post-merger evolution
 ---
 
 ##### Biography
 
-I earned a BS in Physics and Astronomy from the University of Massachusetts Dartmouth in 2018. I am currently a Master's holder and a PhD candidate at the University of New Hampshire, working under the guidance of Francois Foucart.
-
+I am an Assistant Teaching Professor of Physics at the University of New England. I received my PhD in Physics from the University of New Hampshire in 2025 under the supervision of François Foucart, and my BS in Physics and Astronomy from the University of Massachusetts Dartmouth in 2018.
