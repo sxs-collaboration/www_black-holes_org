@@ -13,6 +13,7 @@ arxiv: "2602.21290"
 insp_recid: 3123708
 used_spec:
 used_spectre:
+no_auto_update:
 abstract: |
   Waves launched from the neutron star surface or inner magnetosphere
   propagate through the magnetosphere as small perturbations, but can
