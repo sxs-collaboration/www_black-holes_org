@@ -9,12 +9,8 @@ phone:
 email:
 address: 205 Lewis Hall
 website: https://duetosymmetry.com/
-specialties: Theoretical astrophysics, tests of general relativity, and beyond-GR theories
+specialties: Interface of numerical and analytical relativity, tests of general relativity
 ---
-
-##### Research Projects
-
-Simulating binary black hole systems in beyond-GR theories
 
 ##### Biography
 
