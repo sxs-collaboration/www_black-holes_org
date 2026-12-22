@@ -32,6 +32,7 @@ arxiv: "2303.18039"
 insp_recid: 2647776
 used_spec: true
 used_spectre:
+no_auto_update:
 abstract: |
   We present SEOBNRv5HM, a more accurate and faster
   inspiral-merger-ringdown gravitational waveform model for
