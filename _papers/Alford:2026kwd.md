@@ -12,6 +12,7 @@ arxiv: "2603.06788"
 insp_recid: 3127606
 used_spec: true
 used_spectre:
+no_auto_update:
 abstract: |
   We study the neutrino distributions that arise in a simulation of a
   neutron star merger that uses a Monte Carlo (MC) neutrino transport
