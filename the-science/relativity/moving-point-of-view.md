@@ -29,10 +29,10 @@ turns back.
 <script type="text/javascript" src="{{ site.baseurl }}/js/swf2js.js"></script>
 <script type="text/javascript">
     swf2js.load('{{ site.baseurl }}/flash/astro3.swf',
-    {tagId: "swfId", width: "580", height: "540"});
+    {tagId: "swfId"});
 </script>
 
-<object id="swfId" data="flash/astro3.swf" type="application/x-shockwave-flash" height="540" width="580"><param name="wmode" value="transparent" /><param name="movie" value="flash/astro3.swf" /></object>
+<object id="swfId" data="flash/astro3.swf" type="application/x-shockwave-flash" style="display: block; width: 100%; max-width: 580px; aspect-ratio: 580 / 540;"><param name="wmode" value="transparent" /><param name="movie" value="flash/astro3.swf" /></object>
 
 Of course, we remember that the two astronauts just have different viewpoints, which should be
 treated equally. That means that we should make another chart for the second astronaut. Just as the
