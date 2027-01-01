@@ -14,8 +14,10 @@ jref: "Phys.Rev.D 103, 064022 (2021)"
 doi: "10.1103/PhysRevD.103.064022"
 date: 2021-01-27
 arxiv: "2101.11798"
-used_spec: true
 insp_recid: 1843210
+used_spec: true
+used_spectre:
+no_auto_update:
 abstract: |
   We develop new strategies to build numerical relativity surrogate
   models for eccentric binary black hole systems, which are expected
